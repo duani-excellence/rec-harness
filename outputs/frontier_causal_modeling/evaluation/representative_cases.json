@@ -1,0 +1,569 @@
+[
+  {
+    "scene": "s05",
+    "arm": "ref",
+    "score": true,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.901999999995414,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.250000000008114,
+      "radius_mm": [
+        4.9627865113927445,
+        6.5377591039488685,
+        18.23000885540602,
+        8.143013084151384,
+        9.480402643721565,
+        4.046567295056574
+      ],
+      "gap_mm": [
+        6.672422116606407,
+        11.737792510999077,
+        14.560981053638809,
+        6.345857407690828,
+        12.02304017987342
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s05",
+    "arm": "fix1",
+    "score": true,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.851999999995442,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.22200000000808,
+      "radius_mm": [
+        4.931332987714689,
+        4.886481689218764,
+        9.72429633397842,
+        7.877325060641123,
+        10.278433136890964,
+        1.434735420101827
+      ],
+      "gap_mm": [
+        6.975468716590873,
+        5.841775334106085,
+        2.292273310881987,
+        8.941213742973499,
+        10.556197267596014
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s05",
+    "arm": "fix2",
+    "score": false,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.901999999995414,
+    "first_yellow_loss": {
+      "time": 44.05200000000787,
+      "radius_mm": [
+        4.8961772279406786,
+        5.122021479781472,
+        15.199282401345997,
+        9.234770117432777,
+        11.465971419922699,
+        7.1830703832618745
+      ],
+      "gap_mm": [
+        6.3335991494904675,
+        10.190262644775187,
+        18.0601804483138,
+        5.204434876611297,
+        6.223022626973153
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": false,
+        "tower_p": true,
+        "tower_o": true
+      }
+    },
+    "terminal": {
+      "time": 44.26200000000813,
+      "radius_mm": [
+        4.8935548285117765,
+        5.2904968578300435,
+        15.538177054587795,
+        10.549727664074604,
+        13.411475086252878,
+        9.310544520465006
+      ],
+      "gap_mm": [
+        6.58759857607038,
+        10.366506707781934,
+        18.622672507842715,
+        5.6582596667436365,
+        5.5221636817514215
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": false,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s05",
+    "arm": "joint",
+    "score": true,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.851999999995442,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.234000000008095,
+      "radius_mm": [
+        4.861682117202897,
+        4.250481522542707,
+        10.006590062597972,
+        10.002238839729731,
+        9.144800419391432,
+        3.425631402803569
+      ],
+      "gap_mm": [
+        7.485823908042103,
+        6.592690326689085,
+        3.982111497081044,
+        2.1307992194223746,
+        6.075599753735938
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s11",
+    "arm": "ref",
+    "score": false,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.851999999995442,
+    "first_yellow_loss": {
+      "time": 43.752000000007506,
+      "radius_mm": [
+        4.453238733223733,
+        5.6860533581512,
+        15.374723883983677,
+        25.17905184695981,
+        19.286354797181538,
+        28.88963237831102
+      ],
+      "gap_mm": [
+        9.492686188396334,
+        10.064754934183208,
+        13.059354912960819,
+        8.328385165997139,
+        15.94881995015255
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": false,
+        "tower_p": true,
+        "tower_o": false
+      }
+    },
+    "terminal": {
+      "time": 43.93800000000773,
+      "radius_mm": [
+        4.367564106185754,
+        6.392933866083914,
+        16.874635815349205,
+        27.275501097366426,
+        22.24408106260084,
+        32.286123637743884
+      ],
+      "gap_mm": [
+        10.151808150495233,
+        10.813621648051043,
+        13.528195165013864,
+        8.020966923755754,
+        16.271687499427923
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": false,
+        "tower_p": true,
+        "tower_o": false
+      }
+    }
+  },
+  {
+    "scene": "s11",
+    "arm": "fix1",
+    "score": false,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.851999999995442,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.02800000000784,
+      "radius_mm": [
+        4.56357873236396,
+        5.420708962200087,
+        12.94151979057555,
+        14.320138741324572,
+        15.02747780416815,
+        27.468936665487437
+      ],
+      "gap_mm": [
+        8.190903107544361,
+        8.25838315179458,
+        3.512310750237181,
+        1.023201528028571,
+        14.245766721554899
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": false
+      }
+    }
+  },
+  {
+    "scene": "s11",
+    "arm": "fix2",
+    "score": true,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.851999999995442,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.04200000000786,
+      "radius_mm": [
+        4.578434591955695,
+        4.154906449067344,
+        12.42820862977514,
+        22.484005922130937,
+        14.01434680818403,
+        4.842129521787929
+      ],
+      "gap_mm": [
+        8.298551433808072,
+        8.67310654553786,
+        13.070330153179883,
+        8.627411408166557,
+        9.223083058422837
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s11",
+    "arm": "joint",
+    "score": true,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 27.851999999995442,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.13200000000797,
+      "radius_mm": [
+        4.660164259075439,
+        4.039671594971848,
+        9.58962907371158,
+        9.379507163082124,
+        8.595703179048412,
+        3.141451694293476
+      ],
+      "gap_mm": [
+        6.931811296401792,
+        6.525086336512935,
+        3.897826329537402,
+        2.0943870598607504,
+        5.750684691627584
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s25",
+    "arm": "ref",
+    "score": false,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 28.101999999995304,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 37.70000000000011,
+      "radius_mm": [
+        4.62320908630059,
+        3.984772636135044,
+        8.917930094440875,
+        14.72674415201354,
+        75.28579185441275,
+        187.47550504268565
+      ],
+      "gap_mm": [
+        6.159226012994872,
+        6.1528775795736355,
+        8.567427038981664,
+        88.72732503857655,
+        261.21884494265714
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": false,
+        "tower_o": false
+      }
+    }
+  },
+  {
+    "scene": "s25",
+    "arm": "fix1",
+    "score": false,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 28.101999999995304,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.316000000008195,
+      "radius_mm": [
+        4.794130641135748,
+        3.5066006478279976,
+        5.367194476916441,
+        0.4667061357891874,
+        18.906141474706196,
+        1.93106211630791
+      ],
+      "gap_mm": [
+        4.496821427747989,
+        3.7974268586106374,
+        5.508940926831216,
+        18.47967976597618,
+        17.68910804591009
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": false,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s25",
+    "arm": "fix2",
+    "score": false,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 28.101999999995304,
+    "first_yellow_loss": {
+      "time": 43.752000000007506,
+      "radius_mm": [
+        4.563508378177422,
+        6.009830502566596,
+        15.220130948579044,
+        25.01564656677277,
+        14.54101680437258,
+        3.8648920436056255
+      ],
+      "gap_mm": [
+        9.53179388634063,
+        9.738784321042614,
+        11.418965437946463,
+        10.573175986365902,
+        10.931255220253863
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": false,
+        "tower_p": true,
+        "tower_o": true
+      }
+    },
+    "terminal": {
+      "time": 44.21200000000807,
+      "radius_mm": [
+        4.535129652090965,
+        6.450763728885915,
+        16.2649933877332,
+        26.638804794444454,
+        16.51295340155774,
+        6.055126465284773
+      ],
+      "gap_mm": [
+        10.024236156935855,
+        10.295517478404712,
+        11.905112365454533,
+        10.241688020972013,
+        10.662656650780361
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": false,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  },
+  {
+    "scene": "s25",
+    "arm": "joint",
+    "score": true,
+    "red_to_orange_order": [
+      "tower_r",
+      "tower_g",
+      "tower_b",
+      "tower_y",
+      "tower_p",
+      "tower_o"
+    ],
+    "yellow_confirmed_at": 28.101999999995304,
+    "first_yellow_loss": null,
+    "terminal": {
+      "time": 44.27200000000814,
+      "radius_mm": [
+        4.664322814521413,
+        4.108745207262668,
+        9.761227562723635,
+        9.330852315046332,
+        8.434961674413836,
+        3.033733581878735
+      ],
+      "gap_mm": [
+        7.009296512285237,
+        6.621628066922531,
+        4.116394783321985,
+        2.067337182511612,
+        5.728075933808348
+      ],
+      "layers": {
+        "tower_r": true,
+        "tower_g": true,
+        "tower_b": true,
+        "tower_y": true,
+        "tower_p": true,
+        "tower_o": true
+      }
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-15T17:21:49.304440+00:00",
+  "protocol": "One endpoint forecast at the last shared state before first changed transfer. All 4 options available before execution: maintain plan, restore first deviation to nominal, restore second, or restore both. Same fixed feedback policy for remaining stages. Do not condition on reaching a later stage.",
+  "training": "12 distinct initial layouts; two orderings of 240 plans, at each rank same new seed in both designs; at most 48 new physical trials per design. Include all outcomes. Uniform without replacement. No adaptive label feedback into teacher. Forecast labels are strict 0/1.",
+  "primary": "Compare per-scene all-arm Brier and effect MAE on two single corrections. Joint effect and regret, signed interaction and best-hit secondary. Learning curve 12/24/48. Tie-aware. Full budget primary, identical set of 30 scenes. Seed is cluster.",
+  "p3": "Only advance if at budget 48, D improves BOTH Brier vs A and single-fix effect MAE vs A with both 95% scene-bootstrap paired CIs strictly better and lower single-fix regret vs direct error, with at least 5 uniquely discriminating cases. An independent online set would be necessary. Retrospective oracle branching alone is never online recovery.",
+  "hypothesis": "H1 teacher proposes falsifiable relationships consistent with controlled held-out effects. H2 architecture x acquisition alters learning at fixed physics budget. H3 offline effect prediction versus fixed baselines, not validated deployment.",
+  "groups": "A and B use same conventional learner. C and D are unmodified teacher code. A/C share uniform. B/D share teacher schedule. Human/heuristic see identical inputs. Model evaluation is offline and label-blind. Holdout intervention payload and seeded truth withheld until frozen."
+}

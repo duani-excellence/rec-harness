@@ -1,0 +1,1840 @@
+{
+  "different_choices": [
+    "o05",
+    "o07",
+    "o14",
+    "o21",
+    "o26"
+  ],
+  "different_scores": [
+    "o14"
+  ],
+  "teacher_failures": {
+    "o07": {
+      "ref": 0,
+      "fix2": 0,
+      "fix1": 0,
+      "joint": 1
+    },
+    "o11": {
+      "ref": 0,
+      "fix2": 0,
+      "fix1": 0,
+      "joint": 1
+    },
+    "o15": {
+      "ref": 0,
+      "fix1": 0,
+      "joint": 1
+    },
+    "o24": {
+      "ref": 0,
+      "fix2": 1,
+      "fix1": 0,
+      "joint": 1
+    }
+  },
+  "scope": "Observed actions only. Absent alternatives are unknown.",
+  "scenes": {
+    "o00": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.7092045239111427,
+          0.7237940739583395,
+          0.7092045239111427
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.7342902814506692,
+          0.9223705374435115,
+          0.7342902814506692
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.14923661221906825,
+          0.9746598133210427,
+          0.584258092208472
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.003000121139751219,
+          0.9868599791715941,
+          0.9591333235515381
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": null
+      }
+    },
+    "o01": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.668343839426892,
+          0.668343839426892,
+          0.7237940739583395
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.6737070994545215,
+          0.6737070994545215,
+          0.9223705374435115
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.05818612239117682,
+          0.0,
+          0.9051901035035399
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.003000001666582778,
+          0.003132971199374739,
+          0.9649695567723054
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1140000000025836,
+        "scores": null
+      }
+    },
+    "o02": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.7547169811320755,
+          0.7547169811320755,
+          0.8333333333333334
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.389360766050778,
+          0.8249137318359602,
+          0.8603259697972047
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.0,
+          0.3955419528032815,
+          0.9248553404222335
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.003,
+          0.003000000000019655,
+          0.9866718964623792
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.112000000002581,
+        "scores": null
+      }
+    },
+    "o03": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.7237940739583395,
+          0.7237940739583395,
+          0.7272727272727273
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0740000000025347,
+        "scores": [
+          0.6737070994545215,
+          0.9223705374435115,
+          0.740774899182154
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0740000000025347,
+        "scores": [
+          0.09395104483298466,
+          0.8647936267163119,
+          0.06769574820544033
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0740000000025347,
+        "scores": [
+          0.0030000000008433367,
+          0.9865207083996915,
+          0.003
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": null
+      }
+    },
+    "o04": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.7364065644938681,
+          0.8333333333333334,
+          0.7364065644938681
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1040000000025714,
+        "scores": [
+          0.7261149812607791,
+          0.9426758241011313,
+          0.9514318456497438
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.6538947284646032,
+          1.0,
+          1.0
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.01581610642656314,
+          0.9809107404010895,
+          0.9618206191982805
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.112000000002581,
+        "scores": null
+      }
+    },
+    "o05": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.7574861149062481,
+          0.8,
+          0.7574861149062481
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.7616959353033641,
+          0.9088770389851438,
+          0.7616959353033641
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.088000000002552,
+        "scores": [
+          0.19511770893881208,
+          0.8812162796572105,
+          0.5373634911375924
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0860000000025494,
+        "scores": [
+          0.060329469156364425,
+          0.9428074630434806,
+          0.9838579727579863
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0680000000025274,
+        "scores": null
+      }
+    },
+    "o06": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.7017543859649122,
+          0.7017543859649122,
+          0.7574861149062481
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.16110894957658525,
+          0.7005671424739729,
+          0.8909031788043871
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.0,
+          0.0,
+          0.689744077677793
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.003,
+          0.003,
+          0.978051567705537
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0960000000025616,
+        "scores": null
+      }
+    },
+    "o07": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.668343839426892,
+          0.668343839426892,
+          0.7547169811320755
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.6737070994545215,
+          0.6737070994545215,
+          0.8249137318359602
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.022040893744987633,
+          0.0,
+          0.3432960402298335
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.0030000000002150576,
+          0.0031652896925923476,
+          0.0030000000000033307
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.106000000002574,
+        "scores": null
+      }
+    },
+    "o08": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.7017543859649122,
+          0.7364065644938681,
+          0.7017543859649122
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.44701221297516064,
+          0.9514318456497438,
+          0.47807656584606567
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": [
+          0.003,
+          0.9861576389419996,
+          0.003
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.094000000002559,
+        "scores": null
+      }
+    },
+    "o09": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0820000000025445,
+        "scores": [
+          0.7237940739583395,
+          0.7237940739583395,
+          0.7574861149062481
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0820000000025445,
+        "scores": [
+          0.7941296281990528,
+          0.7941296281990528,
+          0.8909031788043871
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0820000000025445,
+        "scores": [
+          0.2618887046836632,
+          0.28053177197764956,
+          0.9713415113413495
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0820000000025445,
+        "scores": [
+          0.003000050282108773,
+          0.3251607255742637,
+          0.9783102920990864
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1400000000026154,
+        "scores": null
+      }
+    },
+    "o10": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 1.9620000000023978,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.7483122185461956,
+          0.7483122185461956,
+          0.7843137254901962
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.048000000002503,
+        "scores": [
+          0.7054734529357788,
+          0.9088770389851438,
+          0.7546373532360181
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.048000000002503,
+        "scores": [
+          0.1295729557794636,
+          0.7298488893564659,
+          0.4904069897336303
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.048000000002503,
+        "scores": [
+          0.8498057334035911,
+          0.9766889946822914,
+          0.8149311072207647
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": null
+      }
+    },
+    "o11": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.7017543859649122,
+          0.7017543859649122,
+          0.7142857142857143
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.4696623118655729,
+          0.6341355910108007,
+          0.4696623118655729
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.05273707692749696,
+          0.14777078093320484,
+          0.0
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.0030000000001197055,
+          0.0030000020616039714,
+          0.0030000001016052065
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.080000000002542,
+        "scores": null
+      }
+    },
+    "o12": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 1.9660000000024027,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0240000000024736,
+        "scores": [
+          0.7483122185461956,
+          0.7661873021162315,
+          0.7483122185461956
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0240000000024736,
+        "scores": [
+          0.7991114265253727,
+          0.9426758241011313,
+          0.7991114265253727
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0240000000024736,
+        "scores": [
+          0.33774905974427316,
+          1.0,
+          0.7091813934326283
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0240000000024736,
+        "scores": [
+          0.9640463251539474,
+          0.9865941708543394,
+          0.962328075042841
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.102000000002569,
+        "scores": null
+      }
+    },
+    "o13": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.7692307692307692,
+          0.7692307692307692,
+          0.795297720455502
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.84224131298103,
+          0.8581489350995123,
+          0.918713920386427
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.5352193444885489,
+          0.6545280043198196,
+          1.0
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": [
+          0.9810819675255997,
+          0.7517600882818402,
+          0.9828493196609881
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": null
+      }
+    },
+    "o14": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.6609572678987891,
+          0.6609572678987891,
+          0.7191593111559497
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.016000000002464,
+        "scores": [
+          0.6243375108775037,
+          0.7160597938157098,
+          0.6531693915283815
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.0,
+          0.10153453677819857,
+          0.15263300994071005
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.016000000002464,
+        "scores": [
+          0.18259078690755517,
+          0.8280223008543635,
+          0.260744320223851
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0920000000025567,
+        "scores": null
+      }
+    },
+    "o15": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.6992438486476916,
+          0.7142857142857143,
+          0.6992438486476916
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.6009679821704416,
+          0.6899744811276125,
+          0.6009679821704416
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.15574859247447348,
+          0.25714500451015054,
+          0.018920341730184642
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.003000003773266717,
+          0.0030015670957398554,
+          0.003000288084262316
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1400000000026154,
+        "scores": null
+      }
+    },
+    "o16": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.058000000002515,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.112000000002581,
+        "scores": [
+          0.7407407407407407,
+          0.7407407407407407,
+          0.7843137254901962
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.06200000000252,
+        "scores": [
+          0.7755204951527146,
+          0.7858349830425586,
+          0.7755204951527146
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.112000000002581,
+        "scores": [
+          0.23344362015862885,
+          0.26608590649222186,
+          0.3574693603906032
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.112000000002581,
+        "scores": [
+          0.6373943599220141,
+          0.6896421426745837,
+          0.9324507117123874
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.116000000002586,
+        "scores": null
+      }
+    },
+    "o17": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.066000000002525,
+        "scores": [
+          0.6794867439191895,
+          0.795297720455502,
+          0.6794867439191895
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.066000000002525,
+        "scores": [
+          0.44899057941337195,
+          0.918713920386427,
+          0.44899057941337195
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.066000000002525,
+        "scores": [
+          0.0,
+          0.7743709358602935,
+          0.02485635305703704
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.066000000002525,
+        "scores": [
+          0.003,
+          0.976747866389798,
+          0.003
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0780000000025396,
+        "scores": null
+      }
+    },
+    "o18": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0280000000024785,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.080000000002542,
+        "scores": [
+          0.7483122185461956,
+          0.7483122185461956,
+          0.8888888888888888
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.080000000002542,
+        "scores": [
+          0.9088770389851438,
+          0.9088770389851438,
+          0.9328458973291229
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.080000000002542,
+        "scores": [
+          0.6080840842890316,
+          0.7098960601523863,
+          1.0
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.080000000002542,
+        "scores": [
+          0.9733891715080099,
+          0.9778967097818644,
+          0.9807527028188837
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.094000000002559,
+        "scores": null
+      }
+    },
+    "o19": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0500000000025054,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.7290480421372442,
+          0.7290480421372442,
+          0.8230058907721461
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.8556968659094819,
+          0.8581489350995123,
+          0.8704563810803222
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.3341438784034023,
+          0.5686809325478606,
+          1.0
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.7713319202399288,
+          0.7385985892730402,
+          0.9866180125662819
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0640000000025225,
+        "scores": null
+      }
+    },
+    "o20": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.7626325370798966,
+          0.7626325370798966,
+          0.795297720455502
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": [
+          0.5436386872370789,
+          0.918713920386427,
+          0.8359640501852788
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": [
+          0.003556696631092593,
+          0.7159190036759788,
+          0.5584827513042128
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": [
+          0.003981856976557208,
+          0.9830502043722696,
+          0.7346075486178952
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0960000000025616,
+        "scores": null
+      }
+    },
+    "o21": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.066000000002525,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0740000000025347,
+        "scores": [
+          0.6749760688605949,
+          0.6749760688605949,
+          0.739764699587153
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0740000000025347,
+        "scores": [
+          0.8390261574815258,
+          0.84224131298103,
+          0.8552022438686093
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0740000000025347,
+        "scores": [
+          0.021855238225682028,
+          0.31206761047837384,
+          0.6415744373446708
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1140000000025836,
+        "scores": [
+          0.9639625245836633,
+          0.9779197651423696,
+          0.8763199730675196
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0720000000025323,
+        "scores": null
+      }
+    },
+    "o22": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.7359340001604786,
+          0.778183557796153,
+          0.7359340001604786
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.5124973964842103,
+          0.9275735146384823,
+          0.7992317987820854
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.0,
+          0.7816116308876633,
+          0.3700589618114669
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.0032395594051514115,
+          0.982511354992523,
+          0.5094323277485368
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1080000000025763,
+        "scores": null
+      }
+    },
+    "o23": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.6749760688605949,
+          0.6749760688605949,
+          0.711915872758187
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": [
+          0.36008390326226586,
+          0.84224131298103,
+          0.8372285469856936
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": [
+          0.033946853297434854,
+          0.34976181459043487,
+          0.28767984575079497
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.098000000002564,
+        "scores": [
+          0.003,
+          0.9792890641908857,
+          0.18687094546901817
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.084000000002547,
+        "scores": null
+      }
+    },
+    "o24": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.7069245599463547,
+          0.7069245599463547,
+          0.7541704948138379
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_final_not_stably_released",
+        "stable_s": 0.2760000000003373,
+        "scores": [
+          0.6046790847140093,
+          0.959105284294096,
+          0.8859476187202091
+        ]
+      },
+      "A": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_final_not_stably_released",
+        "stable_s": 0.2760000000003373,
+        "scores": [
+          0.2066686897203866,
+          0.6623522647803501,
+          0.4691100740329497
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_final_not_stably_released",
+        "stable_s": 0.2760000000003373,
+        "scores": [
+          0.003071975562321669,
+          0.9185923612038571,
+          0.8050908567182858
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1140000000025836,
+        "scores": null
+      }
+    },
+    "o25": {
+      "reference": {
+        "choice": "ref",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1080000000025763,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.7536264008223367,
+          0.7536264008223367,
+          0.8230058907721461
+        ]
+      },
+      "Human": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.8726949619246283,
+          0.8726949619246283,
+          0.9526869407713173
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.20578532110901504,
+          0.3031754503825712,
+          0.9053391347801372
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1000000000025665,
+        "scores": [
+          0.6209430182781751,
+          0.323056335153346,
+          0.9789179512729533
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0780000000025396,
+        "scores": null
+      }
+    },
+    "o26": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0680000000025274,
+        "scores": [
+          0.7359340001604786,
+          0.7412316001773968,
+          0.7359340001604786
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0680000000025274,
+        "scores": [
+          0.6341355910108007,
+          0.8726949619246283,
+          0.7831298956134298
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0780000000025396,
+        "scores": [
+          0.019905976254865565,
+          0.39881814878276156,
+          0.49207596607325566
+        ]
+      },
+      "D": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0680000000025274,
+        "scores": [
+          0.33937486705297365,
+          0.977791439744819,
+          0.9724380242990937
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0780000000025396,
+        "scores": null
+      }
+    },
+    "o27": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.795297720455502,
+          0.8220261235975244,
+          0.795297720455502
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.7640475997974661,
+          0.9679303490008004,
+          0.9275735146384823
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.102000000002569,
+        "scores": [
+          0.33763302708340914,
+          0.6361360026221864,
+          0.7561916954394956
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.102000000002569,
+        "scores": [
+          0.052081300239803285,
+          0.9085996467914607,
+          0.9524381404327039
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0860000000025494,
+        "scores": null
+      }
+    },
+    "o28": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.6749760688605949,
+          0.6749760688605949,
+          0.7541704948138379
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": [
+          0.6821131388718263,
+          0.84224131298103,
+          0.7574041307606006
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.0,
+          0.18053140691830416,
+          0.230883714712522
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": [
+          0.0056719903485979335,
+          0.37490581221572433,
+          0.9031170176269963
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.1100000000025787,
+        "scores": null
+      }
+    },
+    "o29": {
+      "reference": {
+        "choice": "ref",
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "stable_s": 0.0,
+        "scores": null
+      },
+      "Heuristic": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.7069245599463547,
+          0.7069245599463547,
+          0.7655876216850789
+        ]
+      },
+      "Human": {
+        "choice": "fix1",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.0680000000025274,
+        "scores": [
+          0.9449654658018524,
+          0.9591322411418417,
+          0.9567274471075219
+        ]
+      },
+      "A": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.4127316038510923,
+          0.6689408838266184,
+          0.820630888268133
+        ]
+      },
+      "D": {
+        "choice": "fix2",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.07000000000253,
+        "scores": [
+          0.26050696996385564,
+          0.9675405545246609,
+          0.9697914417869434
+        ]
+      },
+      "both": {
+        "choice": "joint",
+        "y": 1,
+        "reason": null,
+        "stable_s": 2.076000000002537,
+        "scores": null
+      }
+    }
+  }
+}

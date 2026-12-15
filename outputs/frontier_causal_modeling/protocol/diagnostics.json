@@ -1,0 +1,672 @@
+{
+  "scope": "Registered after teacher proposal and before evaluation. Never fit on these 4x4 outcomes. Hold out from the 2x2 budget.",
+  "height": [
+    {
+      "name": "height/h0_00",
+      "seed": 15000,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 0,
+      "height": 0,
+      "block": 0
+    },
+    {
+      "name": "height/h0_10",
+      "seed": 15000,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 1,
+      "height": 0,
+      "block": 0,
+      "parent": "height/h0_00",
+      "fork": 2
+    },
+    {
+      "name": "height/h0_01",
+      "seed": 15000,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 0,
+      "height": 1,
+      "block": 0,
+      "parent": "height/h0_00",
+      "fork": 2
+    },
+    {
+      "name": "height/h0_11",
+      "seed": 15000,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 1,
+      "height": 1,
+      "block": 0,
+      "parent": "height/h0_00",
+      "fork": 2
+    },
+    {
+      "name": "height/h1_00",
+      "seed": 15001,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 0,
+      "height": 0,
+      "block": 1
+    },
+    {
+      "name": "height/h1_10",
+      "seed": 15001,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -12,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 1,
+      "height": 0,
+      "block": 1,
+      "parent": "height/h1_00",
+      "fork": 2
+    },
+    {
+      "name": "height/h1_01",
+      "seed": 15001,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 0,
+      "height": 1,
+      "block": 1,
+      "parent": "height/h1_00",
+      "fork": 2
+    },
+    {
+      "name": "height/h1_11",
+      "seed": 15001,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -12,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "xy": 1,
+      "height": 1,
+      "block": 1,
+      "parent": "height/h1_00",
+      "fork": 2
+    },
+    {
+      "name": "height/h2_00",
+      "seed": 15002,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 0,
+      "height": 0,
+      "block": 2
+    },
+    {
+      "name": "height/h2_10",
+      "seed": 15002,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 1,
+      "height": 0,
+      "block": 2,
+      "parent": "height/h2_00",
+      "fork": 4
+    },
+    {
+      "name": "height/h2_01",
+      "seed": 15002,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 0,
+      "height": 1,
+      "block": 2,
+      "parent": "height/h2_00",
+      "fork": 4
+    },
+    {
+      "name": "height/h2_11",
+      "seed": 15002,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 1,
+      "height": 1,
+      "block": 2,
+      "parent": "height/h2_00",
+      "fork": 4
+    },
+    {
+      "name": "height/h3_00",
+      "seed": 15003,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 0,
+      "height": 0,
+      "block": 3
+    },
+    {
+      "name": "height/h3_10",
+      "seed": 15003,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 1,
+      "height": 0,
+      "block": 3,
+      "parent": "height/h3_00",
+      "fork": 4
+    },
+    {
+      "name": "height/h3_01",
+      "seed": 15003,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 0,
+      "height": 1,
+      "block": 3,
+      "parent": "height/h3_00",
+      "fork": 4
+    },
+    {
+      "name": "height/h3_11",
+      "seed": 15003,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          20
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "xy": 1,
+      "height": 1,
+      "block": 3,
+      "parent": "height/h3_00",
+      "fork": 4
+    }
+  ],
+  "height_contrast": "Extra dz=20 versus 0 mm, at nominal XY and 12mm lateral. Four joint blocks (two earlier and two later; varying direction). Estimate paired binary contrasts by block and difference of contrasts; descriptive only.",
+  "geometry": "Use D at 48 trained examples plus initial 12. Frozen internal channels median[5] terminal maximum adjacent Euclidean XY and [7] maximum radius (mm); compare to observed values on structurally intact arms at end. Report conditional coverage. Also check modeled survival on all arms vs final presence of all five supports. Diagnostic proxy only.",
+  "residual": "For each observed, newly placed layer still supported immediately after placement in unperturbed joint arms, measure mean signed position minus target by layer. Compare with offsets from the teacher text. This is a descriptive check, not an identification of contact mechanics."
+}

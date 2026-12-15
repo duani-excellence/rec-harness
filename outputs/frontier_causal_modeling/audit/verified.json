@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "counts": {
+    "height": 16,
+    "initial": 12,
+    "pilot": 18,
+    "teacher": 48,
+    "test": 120,
+    "uniform": 48
+  },
+  "rollouts": 263,
+  "native_controls": 1,
+  "controller_actions": 24900,
+  "actual_suffix_seconds": 9219.664000000008,
+  "setup_steps_per_world": 125,
+  "wall_seconds_sum": 1221.049200286623,
+  "snapshots": 1257,
+  "exact_restores": 119,
+  "heldout_initial_states": 30,
+  "mechanism_states": 4,
+  "development_states": 61,
+  "cross_split_overlap": 0,
+  "machine": "arm64",
+  "os": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.12.13",
+  "mujoco": "4.1.0"
+}

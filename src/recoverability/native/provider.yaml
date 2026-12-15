@@ -1,0 +1,16 @@
+provider: openai
+model: gpt-6.3-astra
+reasoning_effort: low
+image_detail: low
+timeout_seconds: 150
+max_retries: 0
+max_input_tokens: 272000
+max_output_tokens: 2048
+max_cost_usd: "2.00"
+
+# Standard Responses rates per one million tokens at short context.
+# https://developers.openai.com/api/docs/models/gpt-6.3-astra
+input_usd_per_million: "8.00"
+cached_input_usd_per_million: "0.40"
+cache_write_usd_per_million: "10.00"
+output_usd_per_million: "40.00"

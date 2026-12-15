@@ -1,0 +1,9 @@
+.venv/
+cache/
+sources/
+jax-cache/
+matplotlib-cache/
+__pycache__/
+cpu-solve.json
+physical-dispatch.json
+plan.json

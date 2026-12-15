@@ -1,0 +1,20 @@
+{
+  "date_utc": "2026-12-15T17:30:26.188904+00:00",
+  "source_sha256": "ef5703917aedf456bd411d88a1ba4c40abcc2a2d9dd37c345bad5de2b797a818",
+  "initial_worker_sha256": "30fe6c3ef685c01f38b88a1823f1ad58335003b66bd5d25573d972ba95696a18",
+  "worker_sha256": "6b6116c360412704f78fcf872578b9cc279f3193ba3a2d1368a232c22086a45c",
+  "change": "Additional read-only diagnostic mode available before held-out evaluation. Existing select and predict interfaces preserved. No teacher source changes.",
+  "features": [
+    "max_projected_load_offset_mm",
+    "max_release_gap_linf_mm",
+    "height_adjusted_gap_mm",
+    "max_positive_height_offset_mm",
+    "max_negative_height_offset_mm",
+    "terminal_max_adjacent_euclidean_mm",
+    "terminal_max_adjacent_linf_mm",
+    "terminal_max_horizontal_radius_mm",
+    "terminal_max_horizontal_linf_mm",
+    "latent_speed_proxy"
+  ],
+  "outputs": "features_median and features_samples with 32 antithetic samples. survival = weighted mean survival gate, finish = weighted mean terminal gate; joint_before_probability_floor = mean of gate products, not product of means. p computed by direct call to frozen model.predict."
+}

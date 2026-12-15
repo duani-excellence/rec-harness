@@ -1,0 +1,20 @@
+{
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "timeout_seconds": 1200,
+  "max_retries": 0,
+  "max_input_tokens": 104000,
+  "max_output_tokens": 24000,
+  "max_cost_usd": "2.00",
+  "input_usd_per_million": "8.00",
+  "cached_input_usd_per_million": "0.40",
+  "cache_write_usd_per_million": "10.00",
+  "output_usd_per_million": "40.00",
+  "rates_source": "https://developers.openai.com/api/docs/pricing",
+  "model_source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+  "cache_source": "https://developers.openai.com/api/docs/guides/prompt-caching",
+  "pricing_checked_local_date": "2026-12-16",
+  "pricing_tier": "standard, <=272000 input tokens, default 30 minute cache writes",
+  "pricing_unit": "USD per 1000000 tokens, estimated from reported usage, not an invoice"
+}

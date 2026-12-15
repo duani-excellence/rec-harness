@@ -1,0 +1,61 @@
+task: multi_object_sorting
+instruction: Pick up all six cubes and place each into its color bin. Use two separate slots per bin. Leave all cubes released, stable, and on the table without moving any completed cube again.
+table_height: 0.18
+cube_size: 0.04
+spawn_jitter: 0.008
+safe_transfer_height: 0.50
+sample_period_s: 0.05
+wall_seconds: 180
+sim_seconds: 300
+max_actions: 500
+final_dwell_s: 0.55
+
+palette:
+  red: [0.93, 0.055, 0.04, 1.0]
+  green: [0.035, 0.86, 0.10, 1.0]
+  blue: [0.045, 0.28, 0.94, 1.0]
+
+objects:
+  red_1: {color: red}
+  red_2: {color: red}
+  green_1: {color: green}
+  green_2: {color: green}
+  blue_1: {color: blue}
+  blue_2: {color: blue}
+
+spawn_slots:
+  - [0.34, -0.16]
+  - [0.34, 0.00]
+  - [0.34, 0.16]
+  - [0.43, -0.16]
+  - [0.43, 0.00]
+  - [0.43, 0.16]
+
+zones:
+  red_bin:
+    center: [0.56, -0.16]
+    half_extents: [0.10, 0.055]
+    slots: [[0.515, -0.16], [0.605, -0.16]]
+  green_bin:
+    center: [0.56, 0.00]
+    half_extents: [0.10, 0.055]
+    slots: [[0.515, 0.00], [0.605, 0.00]]
+  blue_bin:
+    center: [0.56, 0.16]
+    half_extents: [0.10, 0.055]
+    slots: [[0.515, 0.16], [0.605, 0.16]]
+
+goal:
+  bins: {red: red_bin, green: green_bin, blue: blue_bin}
+
+scoring:
+  stable_duration_s: 0.35
+  min_stable_samples: 6
+  max_sample_gap_s: 0.075
+  placement_duration_s: 0.12
+  min_placement_samples: 3
+  min_lift_m: 0.022
+  table_bottom_tolerance_m: 0.010
+  released_width_m: 0.055
+  max_linear_speed_m_s: 0.030
+  max_angular_speed_rad_s: 0.45

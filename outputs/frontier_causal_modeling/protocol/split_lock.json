@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-15T17:23:20.358296+00:00",
+  "files": {
+    "protocol/criteria.json": "2647a7e0908a4332def1db8771bfdc22560c14ec69e731de9bb1890b0dbe7ac5",
+    "protocol/initial.json": "4e18b8a3343de28613737ff93140aacd254a3af76d8567dde1fd7cae6684ef45",
+    "protocol/candidate_pool.json": "ada8f1f1082a74a0629a29577752c94c3c647fc99d417e52af7ab7abfb03e191",
+    "protocol/uniform.json": "a0d8d7b76ca79c8f2db88227a6a230355fc1baabab05b46835afb23e53517bbb",
+    "protocol/heldout.json": "c2d5065628b9a9af7d9cba94a161054a736330cc7807f20d8019b8264e0784f5",
+    "protocol/gate0.json": "8b186086dd0dd09e06bfc1184e77751b3d0536f4e6df84275d3b671d562e4c7d",
+    "tower_lab.py": "59cb9318073d295ce99c946e3ba02dff2aac48008ba6ed7e9e9fc67a0d63c9ea",
+    "features.py": "e2dbdb2c4b85fcb43bdf58b2b823739f78750c228684d99cb62fc26cf9e1a183",
+    "protocol_builder.py": "fdb210608484f6fc5b4f88cf98d42d55ddd6cf12d9789d2783fe1722b1e7c354",
+    "teacher/prompt.txt": "1355d24f6b36f818d81404bd7898fbfdf09ab2a5e591b2b8f4e0cbccff0001bc",
+    "teacher/observations.json": "5548dd66c6c4cc1dd540b4cb67250a838bebac51b1ee92c282e3a86a873dbd42"
+  }
+}

@@ -1,0 +1,1277 @@
+{
+  "created": "2026-12-15T17:34:13.262207+00:00",
+  "scenes": [
+    {
+      "name": "o00",
+      "seed": 16000,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        5
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o01",
+      "seed": 16001,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -15,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        5
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o02",
+      "seed": 16002,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          -13,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        3
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o03",
+      "seed": 16003,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        5
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o04",
+      "seed": 16004,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          13
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        3
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o05",
+      "seed": 16005,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          8
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        3
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o06",
+      "seed": 16006,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -10,
+          0,
+          8
+        ],
+        [
+          15,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        5
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o07",
+      "seed": 16007,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -13,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -15,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        5
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o08",
+      "seed": 16008,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        4
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o09",
+      "seed": 16009,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -10,
+          0,
+          8
+        ],
+        [
+          -13,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        5
+      ],
+      "stratum": "magnitude"
+    },
+    {
+      "name": "o10",
+      "seed": 16010,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -9,
+          10
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o11",
+      "seed": 16011,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -17,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o12",
+      "seed": 16012,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -7,
+          0,
+          10
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o13",
+      "seed": 16013,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o14",
+      "seed": 16014,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          15
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o15",
+      "seed": 16015,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -16,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o16",
+      "seed": 16016,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -11,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o17",
+      "seed": 16017,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -9,
+          5
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o18",
+      "seed": 16018,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -9,
+          10
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o19",
+      "seed": 16019,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -11,
+          10
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        6
+      ],
+      "stratum": "late_stage"
+    },
+    {
+      "name": "o20",
+      "seed": 16020,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          5,
+          0
+        ],
+        [
+          -9,
+          -7,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        4
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o21",
+      "seed": 16021,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          -7,
+          10
+        ],
+        [
+          5,
+          -11,
+          15
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        3
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o22",
+      "seed": 16022,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          5,
+          10
+        ],
+        [
+          -9,
+          -7,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        4
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o23",
+      "seed": 16023,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          9,
+          10
+        ],
+        [
+          -5,
+          -11,
+          15
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        3
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o24",
+      "seed": 16024,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -11,
+          -7,
+          0
+        ],
+        [
+          5,
+          5,
+          15
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        5
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o25",
+      "seed": 16025,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -5,
+          -7,
+          0
+        ],
+        [
+          5,
+          -11,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        4
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o26",
+      "seed": 16026,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          5,
+          10
+        ],
+        [
+          7,
+          -11,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 2,
+      "stages": [
+        2,
+        3
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o27",
+      "seed": 16027,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          5,
+          0
+        ],
+        [
+          5,
+          5,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        5
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o28",
+      "seed": 16028,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          -7,
+          0
+        ],
+        [
+          5,
+          -11,
+          15
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 3,
+      "stages": [
+        3,
+        4
+      ],
+      "stratum": "combination"
+    },
+    {
+      "name": "o29",
+      "seed": 16029,
+      "plan": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -5,
+          5,
+          10
+        ],
+        [
+          -5,
+          5,
+          15
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cut": 4,
+      "stages": [
+        4,
+        5
+      ],
+      "stratum": "combination"
+    }
+  ],
+  "groups": [
+    "reference",
+    "Heuristic",
+    "Human",
+    "A",
+    "D",
+    "both"
+  ],
+  "question": "One on-robot decision before any changed motion. No historical snapshot is loaded. Each arm re-executes the entire task forward.",
+  "arms": "A,D at 48, fixed human and max-deviation heuristic may restore at most one of two offsets. Reference follows requested plan. Both simply restores both offsets and is an unrestricted comparator.",
+  "rule": "Propose change only for strictly positive maximum predicted effect >1e-10. Choose first in an exact positive tie. No action resampling. No intermediate decision or extra LLM. Current simulator frame is the same privileged input modality as the offline study.",
+  "metrics": "Strict outcomes, changed arms vs matched reference, unproductive corrections (same or worse binary result), actual calls including observation, simulated and aggregate wall time. Reference failures avoided are prevention, not rescue from a failed state. Paired scene bootstrap."
+}

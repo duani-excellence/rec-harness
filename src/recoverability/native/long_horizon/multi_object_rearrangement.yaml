@@ -1,0 +1,99 @@
+task: multi_object_rearrangement
+instruction: >
+  First unstack both towers and place each of the six cubes into its own buffer.
+  Leave all six cubes released and settled in their separate buffers together
+  before moving any to the final towers. Then reverse each tower in its marked
+  location, following the required bottom-to-top color order, and leave both towers released and stable.
+table_height: 0.18
+cube_size: 0.04
+spawn_jitter: 0.008
+safe_transfer_height: 0.50
+sample_period_s: 0.05
+wall_seconds: 180
+sim_seconds: 300
+max_actions: 500
+final_dwell_s: 0.55
+
+palette:
+  red: [0.93, 0.055, 0.04, 1.0]
+  green: [0.035, 0.86, 0.10, 1.0]
+  blue: [0.045, 0.28, 0.94, 1.0]
+  yellow: [0.95, 0.86, 0.055, 1.0]
+  purple: [0.70, 0.12, 0.80, 1.0]
+  orange: [1.00, 0.40, 0.045, 1.0]
+
+objects:
+  rear_r: {color: red, xy: [0.48, -0.10], level: 0, jitter_group: A}
+  rear_g: {color: green, xy: [0.48, -0.10], level: 1, jitter_group: A}
+  rear_b: {color: blue, xy: [0.48, -0.10], level: 2, jitter_group: A}
+  rear_y: {color: yellow, xy: [0.48, 0.10], level: 0, jitter_group: B}
+  rear_p: {color: purple, xy: [0.48, 0.10], level: 1, jitter_group: B}
+  rear_o: {color: orange, xy: [0.48, 0.10], level: 2, jitter_group: B}
+
+initial_stacks:
+  A: {xy: [0.48, -0.10], bottom_to_top: [rear_r, rear_g, rear_b]}
+  B: {xy: [0.48, 0.10], bottom_to_top: [rear_y, rear_p, rear_o]}
+
+zones:
+  tower_a:
+    center: [0.48, -0.10]
+    half_extents: [0.037, 0.037]
+    slots: [[0.48, -0.10]]
+  tower_b:
+    center: [0.48, 0.10]
+    half_extents: [0.037, 0.037]
+    slots: [[0.48, 0.10]]
+  buffer_red:
+    center: [0.36, -0.18]
+    half_extents: [0.034, 0.034]
+    slots: [[0.36, -0.18]]
+  buffer_green:
+    center: [0.36, 0.00]
+    half_extents: [0.034, 0.034]
+    slots: [[0.36, 0.00]]
+  buffer_blue:
+    center: [0.36, 0.18]
+    half_extents: [0.034, 0.034]
+    slots: [[0.36, 0.18]]
+  buffer_yellow:
+    center: [0.60, -0.18]
+    half_extents: [0.034, 0.034]
+    slots: [[0.60, -0.18]]
+  buffer_purple:
+    center: [0.60, 0.00]
+    half_extents: [0.034, 0.034]
+    slots: [[0.60, 0.00]]
+  buffer_orange:
+    center: [0.60, 0.18]
+    half_extents: [0.034, 0.034]
+    slots: [[0.60, 0.18]]
+
+goal:
+  stacks:
+    A: {xy: [0.48, -0.10], bottom_to_top: [rear_b, rear_g, rear_r]}
+    B: {xy: [0.48, 0.10], bottom_to_top: [rear_o, rear_p, rear_y]}
+  buffers:
+    rear_r: buffer_red
+    rear_g: buffer_green
+    rear_b: buffer_blue
+    rear_y: buffer_yellow
+    rear_p: buffer_purple
+    rear_o: buffer_orange
+  dependencies:
+    - All six cubes must be released and settled in their individual buffers before any final transfer.
+    - Each tower must be rebuilt from its base upward in the specified order.
+
+scoring:
+  stable_duration_s: 0.35
+  min_stable_samples: 6
+  max_sample_gap_s: 0.075
+  placement_duration_s: 0.12
+  min_placement_samples: 3
+  min_lift_m: 0.022
+  table_bottom_tolerance_m: 0.010
+  stack_axis_tolerance_m: 0.025
+  stack_xy_tolerance_m: 0.018
+  stack_height_tolerance_m: 0.012
+  released_width_m: 0.055
+  max_linear_speed_m_s: 0.030
+  max_angular_speed_rad_s: 0.45

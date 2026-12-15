@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-15T17:31:04.894659+00:00",
+  "files": {
+    "protocol/split_lock.json": "bd908e9c179f1566da6384cc31860d21f2db0bf26e39e89f9d772dbd9a47e290",
+    "protocol/uniform_examples.json": "c975f00e54911f2e77947e56752353a152e719c9bd538c2d5a98222bf6bd3883",
+    "protocol/teacher_examples.json": "15c3780f6c152fd6170596e1573321e84dc6179ea00f3c9cb9a868d91bcdf21d",
+    "protocol/teacher_selection.json": "2f04727d5ea00236902587380c3d68987290f4a5dbff67d053cc82b31acc19b7",
+    "protocol/diagnostics.json": "28cd6dcd84815524b7fe80db5ccad2c16f3adc17872d9d42f5d0daf5f6c2d76c",
+    "experiments.py": "1f9d2db11ddade7519bc62a8c08d16926289a96008a9cf514f0ec3a8e824a83d",
+    "predict.py": "104748e45c3af7fcec14e2fd006285bb7832c424d9df88a07cfa858f269e8c1b",
+    "teacher/worker.py": "6b6116c360412704f78fcf872578b9cc279f3193ba3a2d1368a232c22086a45c",
+    "teacher/bundle/model.py": "ef5703917aedf456bd411d88a1ba4c40abcc2a2d9dd37c345bad5de2b797a818",
+    "evaluate_predictions.py": "6e1e0b083448678a1db9f7b4d02dab65e53e677c59920bb2c940c9475f2d3587",
+    "diagnostics.py": "6802c3aeabbaef0136936aa1a6a56976f7edd2452118a1747df3d548fe85d9a9",
+    "height_control.py": "9fb1879590337a6c18167323ef60a35c6bae5a98e752a7b5ca9b0526bbc87b3e",
+    "analysis/__init__.py": "d85a6f6bff97bd558a16869aef4d0ec73e0c0f7af6055252772f773105d7c87a",
+    "analysis/baselines.py": "dfc5d0a43a991016b74ed1773fdbbfe9f53a4e35134faf0e2ee832868bb54ea9",
+    "analysis/metrics.py": "5ddae51968156cb85aa1cf822ccbd75c39e4f293de1260be16b35629d6320043",
+    "analysis/study.py": "9e41b7ef8b65e34a7a805c058fc7e553e52c4cf7f45469319ce30874c95c1c0c",
+    "analysis/test_statistics.py": "a150b13042b700e9eb253a60f1e1c6eb4045db51ae264e6539caaaf69f18188b"
+  }
+}

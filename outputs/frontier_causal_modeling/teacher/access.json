@@ -1,0 +1,11 @@
+{
+  "model": "gpt-6.3-astra",
+  "endpoint": "https://api.openai.com/v1/models/gpt-6.3-astra",
+  "method": "GET",
+  "llm_calls": 0,
+  "sent_user_data": false,
+  "timestamp": "2026-12-15T17:19:26.987550+00:00",
+  "confirmed": true,
+  "http_status": 200,
+  "latency_seconds": 0.921529249753803
+}

@@ -1,0 +1,49 @@
+{
+  "advance": true,
+  "budget": 48,
+  "conditions": {
+    "all_brier": {
+      "passes": true,
+      "comparison": "full_D_minus_A",
+      "paired_difference": {
+        "n_scenes": 30,
+        "mean": -0.06915122955669527,
+        "ci95": [
+          -0.10135452402366148,
+          -0.04044464735109216
+        ]
+      }
+    },
+    "single_effect_mae": {
+      "passes": true,
+      "comparison": "full_D_minus_A",
+      "paired_difference": {
+        "n_scenes": 30,
+        "mean": -0.21064450739293358,
+        "ci95": [
+          -0.2887858126384781,
+          -0.13656162871543137
+        ]
+      }
+    },
+    "single_regret": {
+      "passes": true,
+      "comparison": "full_D_minus_Heuristic",
+      "paired_difference": {
+        "n_scenes": 30,
+        "mean": -0.13333333333333333,
+        "ci95": [
+          -0.26666666666666666,
+          -0.03333333333333333
+        ]
+      }
+    },
+    "distinct_single_fix_outcomes": {
+      "passes": true,
+      "scenes": 12
+    },
+    "complete_test": {
+      "passes": true
+    }
+  }
+}

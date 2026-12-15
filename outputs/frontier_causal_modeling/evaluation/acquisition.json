@@ -1,0 +1,102 @@
+{
+  "uniform": {
+    "12": {
+      "n": 12,
+      "count_first_stage": {
+        "3": 3,
+        "2": 7,
+        "4": 2
+      },
+      "two_offsets": 8,
+      "some_extra_height": 10,
+      "mean_peak_xy_mm": 12.166666666666666,
+      "mean_peak_dz_mm": 10.416666666666666,
+      "observed_success": 3
+    },
+    "24": {
+      "n": 24,
+      "count_first_stage": {
+        "3": 8,
+        "2": 13,
+        "4": 3
+      },
+      "two_offsets": 17,
+      "some_extra_height": 18,
+      "mean_peak_xy_mm": 12.708333333333334,
+      "mean_peak_dz_mm": 9.791666666666666,
+      "observed_success": 5
+    },
+    "48": {
+      "n": 48,
+      "count_first_stage": {
+        "3": 14,
+        "2": 25,
+        "4": 5,
+        "5": 4
+      },
+      "two_offsets": 33,
+      "some_extra_height": 34,
+      "mean_peak_xy_mm": 12.791666666666666,
+      "mean_peak_dz_mm": 10.104166666666666,
+      "observed_success": 10
+    }
+  },
+  "teacher": {
+    "12": {
+      "n": 12,
+      "count_first_stage": {
+        "2": 7,
+        "3": 2,
+        "5": 2,
+        "4": 1
+      },
+      "two_offsets": 9,
+      "some_extra_height": 11,
+      "mean_peak_xy_mm": 10.75,
+      "mean_peak_dz_mm": 17.5,
+      "observed_success": 3
+    },
+    "24": {
+      "n": 24,
+      "count_first_stage": {
+        "2": 14,
+        "3": 3,
+        "5": 4,
+        "4": 3
+      },
+      "two_offsets": 17,
+      "some_extra_height": 20,
+      "mean_peak_xy_mm": 10.375,
+      "mean_peak_dz_mm": 15.416666666666666,
+      "observed_success": 7
+    },
+    "48": {
+      "n": 48,
+      "count_first_stage": {
+        "2": 23,
+        "3": 13,
+        "5": 6,
+        "4": 6
+      },
+      "two_offsets": 35,
+      "some_extra_height": 35,
+      "mean_peak_xy_mm": 11.479166666666666,
+      "mean_peak_dz_mm": 12.083333333333334,
+      "observed_success": 12
+    }
+  },
+  "overlap": {
+    "12": {
+      "plans": 0,
+      "identical_layout_and_plan": 0
+    },
+    "24": {
+      "plans": 2,
+      "identical_layout_and_plan": 0
+    },
+    "48": {
+      "plans": 8,
+      "identical_layout_and_plan": 0
+    }
+  }
+}

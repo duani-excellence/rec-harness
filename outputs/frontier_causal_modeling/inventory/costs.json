@@ -1,0 +1,220 @@
+{
+  "rollouts": 443,
+  "by_phase": {
+    "height": 16,
+    "initial": 12,
+    "pilot": 18,
+    "teacher": 48,
+    "test": 120,
+    "uniform": 48,
+    "native_control": 1,
+    "online": 180
+  },
+  "unique_layouts": 125,
+  "calls": 45824,
+  "simulated_s": 16952.354,
+  "wall_sum_s": 2265.818708,
+  "online_call_breakdown": {
+    "reference": {
+      "observe": 1076,
+      "open_gripper": 316,
+      "move_to": 1424,
+      "close_gripper": 158,
+      "wait": 158
+    },
+    "Heuristic": {
+      "observe": 1209,
+      "open_gripper": 354,
+      "move_to": 1594,
+      "close_gripper": 177,
+      "wait": 177
+    },
+    "Human": {
+      "observe": 1230,
+      "open_gripper": 360,
+      "move_to": 1620,
+      "close_gripper": 180,
+      "wait": 180
+    },
+    "A": {
+      "observe": 1230,
+      "open_gripper": 360,
+      "move_to": 1620,
+      "close_gripper": 180,
+      "wait": 180
+    },
+    "D": {
+      "observe": 1230,
+      "open_gripper": 360,
+      "move_to": 1621,
+      "close_gripper": 180,
+      "wait": 180
+    },
+    "both": {
+      "observe": 1230,
+      "open_gripper": 360,
+      "move_to": 1620,
+      "close_gripper": 180,
+      "wait": 180
+    }
+  },
+  "online_motion_totals": {
+    "reference": 1898,
+    "Heuristic": 2125,
+    "Human": 2160,
+    "A": 2160,
+    "D": 2161,
+    "both": 2160
+  },
+  "definition": "Count restored suffixes once, exclude repeated logged prefix, setup steps and QA after publication. Wall sums across workers are not elapsed time.",
+  "formal_generation": {
+    "model": "gpt-6.3-astra",
+    "llm_calls": 1,
+    "count_requests": 1,
+    "retries": 0,
+    "status": "generated",
+    "api_cost_usd": 1.090434,
+    "timestamp_utc": "2026-12-15T17:23:19.554048+00:00",
+    "counted_input_tokens": 29196,
+    "reservation_usd": 1.25196,
+    "served_model": "gpt-6.3-astra",
+    "input_tokens": 29196,
+    "output_tokens": 19962,
+    "cached_tokens": 0,
+    "cache_write_tokens": 29193,
+    "api_cost_is_upper_bound": false,
+    "total_tokens": 49158,
+    "reasoning_tokens": 11523,
+    "count_matches": true,
+    "within_budget": true,
+    "elapsed_seconds": 362.62377412524074,
+    "generation_seconds": 359.37407229235396
+  },
+  "llm_calls_at_evaluation": 0,
+  "offline_model_times": [
+    {
+      "group": "A",
+      "budget": 0,
+      "n_training": 12,
+      "fit_seconds": 0.0009182500652968884,
+      "infer_seconds": 0.01999616716057062
+    },
+    {
+      "group": "C",
+      "budget": 0,
+      "n_training": 12,
+      "fit_seconds": 0.019592707976698875,
+      "infer_seconds": 0.3981539588421583,
+      "process_seconds": 0.4876669580116868
+    },
+    {
+      "group": "Human",
+      "budget": 0,
+      "n_training": 12,
+      "fit_seconds": 2.9997900128364563e-06,
+      "infer_seconds": 0.013965415768325329
+    },
+    {
+      "group": "Heuristic",
+      "budget": 0,
+      "n_training": 12,
+      "fit_seconds": 1.3746321201324463e-06,
+      "infer_seconds": 0.0014102919958531857
+    },
+    {
+      "group": "A",
+      "budget": 12,
+      "n_training": 24,
+      "fit_seconds": 0.0016093752346932888,
+      "infer_seconds": 0.02031508320942521
+    },
+    {
+      "group": "B",
+      "budget": 12,
+      "n_training": 24,
+      "fit_seconds": 0.0013048341497778893,
+      "infer_seconds": 0.020333499647676945
+    },
+    {
+      "group": "C",
+      "budget": 12,
+      "n_training": 24,
+      "fit_seconds": 0.03724354086443782,
+      "infer_seconds": 0.3972433339804411,
+      "process_seconds": 0.5065151252783835
+    },
+    {
+      "group": "D",
+      "budget": 12,
+      "n_training": 24,
+      "fit_seconds": 0.03786137467250228,
+      "infer_seconds": 0.40586062520742416,
+      "process_seconds": 0.5149017502553761
+    },
+    {
+      "group": "A",
+      "budget": 24,
+      "n_training": 36,
+      "fit_seconds": 0.002220666967332363,
+      "infer_seconds": 0.02058866573497653
+    },
+    {
+      "group": "B",
+      "budget": 24,
+      "n_training": 36,
+      "fit_seconds": 0.001935834065079689,
+      "infer_seconds": 0.02020033309236169
+    },
+    {
+      "group": "C",
+      "budget": 24,
+      "n_training": 36,
+      "fit_seconds": 0.05527954129502177,
+      "infer_seconds": 0.4041103748604655,
+      "process_seconds": 0.5320224999450147
+    },
+    {
+      "group": "D",
+      "budget": 24,
+      "n_training": 36,
+      "fit_seconds": 0.05579120898619294,
+      "infer_seconds": 0.40432799980044365,
+      "process_seconds": 0.5340028749778867
+    },
+    {
+      "group": "A",
+      "budget": 48,
+      "n_training": 60,
+      "fit_seconds": 0.004560333210974932,
+      "infer_seconds": 0.02083675004541874
+    },
+    {
+      "group": "B",
+      "budget": 48,
+      "n_training": 60,
+      "fit_seconds": 0.003422082867473364,
+      "infer_seconds": 0.020349417347460985
+    },
+    {
+      "group": "C",
+      "budget": 48,
+      "n_training": 60,
+      "fit_seconds": 0.0892702923156321,
+      "infer_seconds": 0.40287125017493963,
+      "process_seconds": 0.5674298331141472
+    },
+    {
+      "group": "D",
+      "budget": 48,
+      "n_training": 60,
+      "fit_seconds": 0.08930258266627789,
+      "infer_seconds": 0.3950381251052022,
+      "process_seconds": 0.5590974581427872
+    }
+  ],
+  "selection_times": {
+    "fit_seconds": 0.0,
+    "infer_seconds": 0.3807525420561433,
+    "process_seconds": 0.4480946250259876
+  }
+}

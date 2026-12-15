@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "hypotheses": {"type": "string"},
+    "model_source": {"type": "string"},
+    "design": {"type": "string"}
+  },
+  "required": ["hypotheses", "model_source", "design"],
+  "additionalProperties": false
+}

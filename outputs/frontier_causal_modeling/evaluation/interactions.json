@@ -1,0 +1,7622 @@
+[
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.33321387485701787,
+    "interaction_absolute_error": 0.6667861251429821
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.45401382704051385,
+    "interaction_absolute_error": 0.45401382704051385
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6527888319755553,
+    "interaction_absolute_error": 0.34721116802444474
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.4529113752120053,
+    "interaction_absolute_error": 0.5470886247879947
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.488645707802354,
+    "interaction_absolute_error": 0.5113542921976459
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": -0.16919976332779452,
+    "interaction_absolute_error": 1.1691997633277946
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.1542392077510878,
+    "interaction_absolute_error": 0.1542392077510878
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.024244107033913775,
+    "interaction_absolute_error": 1.0242441070339137
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.1436101384078605,
+    "interaction_absolute_error": 0.1436101384078605
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.18731779986276753,
+    "interaction_absolute_error": 0.18731779986276753
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0026667302492371925,
+    "interaction_absolute_error": 0.0026667302492371925
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.32674528466075303,
+    "interaction_absolute_error": 0.32674528466075303
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.22811779065262855,
+    "interaction_absolute_error": 0.22811779065262855
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.44884341830752184,
+    "interaction_absolute_error": 0.44884341830752184
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.1038772422623071,
+    "interaction_absolute_error": 0.1038772422623071
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.23238244503054006,
+    "interaction_absolute_error": 0.7676175549694599
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5837619441592478,
+    "interaction_absolute_error": 0.41623805584075224
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.16377169237926562,
+    "interaction_absolute_error": 0.16377169237926562
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.4562385006338695,
+    "interaction_absolute_error": 0.4562385006338695
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.11508055775139603,
+    "interaction_absolute_error": 0.11508055775139603
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.0757412460352287,
+    "interaction_absolute_error": 1.0757412460352287
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.30588198738467226,
+    "interaction_absolute_error": 0.6941180126153277
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04534409101477771,
+    "interaction_absolute_error": 0.04534409101477771
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.32019935153792045,
+    "interaction_absolute_error": 1.3201993515379205
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.23434539280609246,
+    "interaction_absolute_error": 0.23434539280609246
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.3783939650189717,
+    "interaction_absolute_error": 0.6216060349810283
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.24643875377080396,
+    "interaction_absolute_error": 0.7535612462291961
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.26164600116540854,
+    "interaction_absolute_error": 0.26164600116540854
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.21632056610889916,
+    "interaction_absolute_error": 0.21632056610889916
+  },
+  {
+    "group": "A",
+    "budget": 0,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.06434575018634114,
+    "interaction_absolute_error": 0.06434575018634114
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5326533418374031,
+    "interaction_absolute_error": 0.4673466581625969
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.6809736037776173,
+    "interaction_absolute_error": 0.6809736037776173
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.8194294546318717,
+    "interaction_absolute_error": 0.18057054536812833
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.643000165416758,
+    "interaction_absolute_error": 0.356999834583242
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7063597747087469,
+    "interaction_absolute_error": 0.2936402252912531
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": -0.43034140712031665,
+    "interaction_absolute_error": 1.4303414071203167
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.11356638430944996,
+    "interaction_absolute_error": 0.11356638430944996
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.17856768438914758,
+    "interaction_absolute_error": 1.1785676843891475
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.09102442444601075,
+    "interaction_absolute_error": 0.09102442444601075
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.058471996648341684,
+    "interaction_absolute_error": 0.058471996648341684
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.2372275462085791,
+    "interaction_absolute_error": 0.2372275462085791
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5380006355814544,
+    "interaction_absolute_error": 0.5380006355814544
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0646533139721513,
+    "interaction_absolute_error": 0.0646533139721513
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5916921522760715,
+    "interaction_absolute_error": 0.5916921522760715
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.135864550072344,
+    "interaction_absolute_error": 0.135864550072344
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.159931115610053,
+    "interaction_absolute_error": 0.840068884389947
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7103249490478671,
+    "interaction_absolute_error": 0.28967505095213286
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.10260097859674097,
+    "interaction_absolute_error": 0.10260097859674097
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.34363149042885177,
+    "interaction_absolute_error": 0.34363149042885177
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.05342362957237329,
+    "interaction_absolute_error": 0.05342362957237329
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.34623422765435463,
+    "interaction_absolute_error": 0.6537657723456454
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.11506538028923508,
+    "interaction_absolute_error": 0.8849346197107649
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.26363709454185125,
+    "interaction_absolute_error": 0.26363709454185125
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.2411216089461404,
+    "interaction_absolute_error": 1.2411216089461403
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.2000343265066869,
+    "interaction_absolute_error": 0.2000343265066869
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.18132745319148857,
+    "interaction_absolute_error": 0.8186725468085114
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.22287258164261892,
+    "interaction_absolute_error": 0.7771274183573811
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.13543474757794907,
+    "interaction_absolute_error": 0.13543474757794907
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.31261651433965043,
+    "interaction_absolute_error": 0.31261651433965043
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.389600348301968,
+    "interaction_absolute_error": 0.389600348301968
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.4120413365520772,
+    "interaction_absolute_error": 0.5879586634479228
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.6743745164261201,
+    "interaction_absolute_error": 0.6743745164261201
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7320117572503899,
+    "interaction_absolute_error": 0.2679882427496101
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6150167433876617,
+    "interaction_absolute_error": 0.38498325661233834
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.44102901372892317,
+    "interaction_absolute_error": 0.5589709862710768
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": -0.5547564126156306,
+    "interaction_absolute_error": 1.5547564126156306
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.1969446918455651,
+    "interaction_absolute_error": 0.1969446918455651
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.25316266708128743,
+    "interaction_absolute_error": 1.2531626670812874
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.237347699253349,
+    "interaction_absolute_error": 0.237347699253349
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.09444609907242951,
+    "interaction_absolute_error": 0.09444609907242951
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.3201768478156068,
+    "interaction_absolute_error": 0.3201768478156068
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5512856657176929,
+    "interaction_absolute_error": 0.5512856657176929
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0422317935789667,
+    "interaction_absolute_error": 0.0422317935789667
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5164168682796725,
+    "interaction_absolute_error": 0.5164168682796725
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.15821074768510512,
+    "interaction_absolute_error": 0.15821074768510512
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.05558259211239275,
+    "interaction_absolute_error": 0.9444174078876073
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6826575662878369,
+    "interaction_absolute_error": 0.3173424337121631
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.19748082601932443,
+    "interaction_absolute_error": 0.19748082601932443
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.380462799062967,
+    "interaction_absolute_error": 0.380462799062967
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.10997144486009325,
+    "interaction_absolute_error": 0.10997144486009325
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.5468012493534804,
+    "interaction_absolute_error": 0.4531987506465196
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.2630301922454159,
+    "interaction_absolute_error": 0.7369698077545841
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.28521580028119137,
+    "interaction_absolute_error": 0.28521580028119137
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.19341799047821323,
+    "interaction_absolute_error": 1.1934179904782132
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.08088932126181489,
+    "interaction_absolute_error": 0.08088932126181489
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.16110831325642896,
+    "interaction_absolute_error": 0.8388916867435711
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.21241186471017165,
+    "interaction_absolute_error": 0.7875881352898284
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.32586737141777067,
+    "interaction_absolute_error": 0.32586737141777067
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.2950387718492869,
+    "interaction_absolute_error": 0.2950387718492869
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.4782219820849008,
+    "interaction_absolute_error": 0.4782219820849008
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.8858434526990229,
+    "interaction_absolute_error": 0.11415654730097713
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.4144831516605646,
+    "interaction_absolute_error": 0.4144831516605646
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9693197646822367,
+    "interaction_absolute_error": 0.030680235317763316
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.41167575666702416,
+    "interaction_absolute_error": 0.5883242433329758
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6673117074251702,
+    "interaction_absolute_error": 0.3326882925748298
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": -0.4254522440253725,
+    "interaction_absolute_error": 1.4254522440253725
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.3658301767051404,
+    "interaction_absolute_error": 0.3658301767051404
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.12772230795275463,
+    "interaction_absolute_error": 1.1277223079527547
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.12212319068126343,
+    "interaction_absolute_error": 0.12212319068126343
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.12135671053100783,
+    "interaction_absolute_error": 0.12135671053100783
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.23731518349406888,
+    "interaction_absolute_error": 0.23731518349406888
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.34773760138728516,
+    "interaction_absolute_error": 0.34773760138728516
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.011584282830815584,
+    "interaction_absolute_error": 0.011584282830815584
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5479960199991292,
+    "interaction_absolute_error": 0.5479960199991292
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.16473266019143873,
+    "interaction_absolute_error": 0.16473266019143873
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.09473230271211963,
+    "interaction_absolute_error": 0.9052676972878804
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7644456661509267,
+    "interaction_absolute_error": 0.23555433384907332
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.1677602903205001,
+    "interaction_absolute_error": 0.1677602903205001
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.42920260829287404,
+    "interaction_absolute_error": 0.42920260829287404
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.1062104209933501,
+    "interaction_absolute_error": 0.1062104209933501
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.46818276560838035,
+    "interaction_absolute_error": 0.5318172343916197
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.308212856542455,
+    "interaction_absolute_error": 0.691787143457545
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.18126730278968006,
+    "interaction_absolute_error": 0.18126730278968006
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.062016717735129845,
+    "interaction_absolute_error": 1.0620167177351298
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04169616428565581,
+    "interaction_absolute_error": 0.04169616428565581
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.033792955789780255,
+    "interaction_absolute_error": 1.0337929557897803
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.35706707323375875,
+    "interaction_absolute_error": 0.6429329267662413
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.2233192254375761,
+    "interaction_absolute_error": 0.2233192254375761
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.463064121484552,
+    "interaction_absolute_error": 0.463064121484552
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.4025666141382944,
+    "interaction_absolute_error": 0.4025666141382944
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5302799820194323,
+    "interaction_absolute_error": 0.46972001798056773
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.26734660044539404,
+    "interaction_absolute_error": 0.26734660044539404
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.8404831338520151,
+    "interaction_absolute_error": 0.15951686614798488
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6509410060894338,
+    "interaction_absolute_error": 0.34905899391056616
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.8168069994968523,
+    "interaction_absolute_error": 0.18319300050314768
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": -0.00032200407882704285,
+    "interaction_absolute_error": 1.000322004078827
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.17406880973257854,
+    "interaction_absolute_error": 0.17406880973257854
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.04756862096365616,
+    "interaction_absolute_error": 0.9524313790363439
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.18124140595743266,
+    "interaction_absolute_error": 0.18124140595743266
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.20010938482424373,
+    "interaction_absolute_error": 0.20010938482424373
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.018323173079749094,
+    "interaction_absolute_error": 0.018323173079749094
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.7306396062063889,
+    "interaction_absolute_error": 0.7306396062063889
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.3623508907615709,
+    "interaction_absolute_error": 0.3623508907615709
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.7427439033870111,
+    "interaction_absolute_error": 0.7427439033870111
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.11043714798766835,
+    "interaction_absolute_error": 0.11043714798766835
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.34563947843849385,
+    "interaction_absolute_error": 0.6543605215615061
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6797659903667564,
+    "interaction_absolute_error": 0.32023400963324355
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.11910291093553227,
+    "interaction_absolute_error": 0.11910291093553227
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.6660551121453993,
+    "interaction_absolute_error": 0.6660551121453993
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.14737434860413437,
+    "interaction_absolute_error": 0.14737434860413437
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.001645762845746468,
+    "interaction_absolute_error": 1.0016457628457465
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.48509762939863577,
+    "interaction_absolute_error": 0.5149023706013642
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.03503920003191441,
+    "interaction_absolute_error": 0.03503920003191441
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.28355658717995613,
+    "interaction_absolute_error": 1.2835565871799561
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.21405391593262685,
+    "interaction_absolute_error": 0.21405391593262685
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.31420472847129155,
+    "interaction_absolute_error": 0.6857952715287084
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.377554967472488,
+    "interaction_absolute_error": 0.6224450325275119
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.3654621639631654,
+    "interaction_absolute_error": 0.3654621639631654
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.4219321484788039,
+    "interaction_absolute_error": 0.4219321484788039
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.061238492701781444,
+    "interaction_absolute_error": 0.061238492701781444
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5334369020996783,
+    "interaction_absolute_error": 0.4665630979003217
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.17911831826917135,
+    "interaction_absolute_error": 0.17911831826917135
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7571325004250142,
+    "interaction_absolute_error": 0.24286749957498577
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5865301086404513,
+    "interaction_absolute_error": 0.4134698913595487
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6951311876632484,
+    "interaction_absolute_error": 0.30486881233675156
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.021143868065013005,
+    "interaction_absolute_error": 0.978856131934987
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.16507693415765767,
+    "interaction_absolute_error": 0.16507693415765767
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.09174762865536756,
+    "interaction_absolute_error": 0.9082523713446324
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.11398602686357595,
+    "interaction_absolute_error": 0.11398602686357595
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.1939749515442642,
+    "interaction_absolute_error": 0.1939749515442642
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.14020562992320412,
+    "interaction_absolute_error": 0.14020562992320412
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.4139893760752128,
+    "interaction_absolute_error": 0.4139893760752128
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.24500622191454952,
+    "interaction_absolute_error": 0.24500622191454952
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.6422260914641694,
+    "interaction_absolute_error": 0.6422260914641694
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.09591870566765304,
+    "interaction_absolute_error": 0.09591870566765304
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.3518633856529213,
+    "interaction_absolute_error": 0.6481366143470787
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6525426926021056,
+    "interaction_absolute_error": 0.3474573073978944
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.26875045577008433,
+    "interaction_absolute_error": 0.26875045577008433
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.6439908054568437,
+    "interaction_absolute_error": 0.6439908054568437
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.13141152753177252,
+    "interaction_absolute_error": 0.13141152753177252
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.14716128104270199,
+    "interaction_absolute_error": 1.147161281042702
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.4976763798984152,
+    "interaction_absolute_error": 0.5023236201015848
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.14803269154149196,
+    "interaction_absolute_error": 0.14803269154149196
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.21903494636508358,
+    "interaction_absolute_error": 1.2190349463650836
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.15267804267232032,
+    "interaction_absolute_error": 0.15267804267232032
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.2193558473821895,
+    "interaction_absolute_error": 0.7806441526178105
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.4330017708329039,
+    "interaction_absolute_error": 0.5669982291670961
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5261108906739442,
+    "interaction_absolute_error": 0.5261108906739442
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5168898047804479,
+    "interaction_absolute_error": 0.5168898047804479
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.09696198395360439,
+    "interaction_absolute_error": 0.09696198395360439
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5040460015830157,
+    "interaction_absolute_error": 0.4959539984169843
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.2279384495937835,
+    "interaction_absolute_error": 0.2279384495937835
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7103914874838164,
+    "interaction_absolute_error": 0.2896085125161836
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.20212799003193016,
+    "interaction_absolute_error": 0.7978720099680698
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6331414885132625,
+    "interaction_absolute_error": 0.36685851148673754
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": -0.15630635805037596,
+    "interaction_absolute_error": 1.1563063580503758
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.3582505279531434,
+    "interaction_absolute_error": 0.3582505279531434
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.008257918089621397,
+    "interaction_absolute_error": 1.0082579180896214
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.04962283873522488,
+    "interaction_absolute_error": 0.04962283873522488
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.018902986011841705,
+    "interaction_absolute_error": 0.018902986011841705
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.031577510489650074,
+    "interaction_absolute_error": 0.031577510489650074
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.3544767412887414,
+    "interaction_absolute_error": 0.3544767412887414
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.18041011982596494,
+    "interaction_absolute_error": 0.18041011982596494
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.546424498206999,
+    "interaction_absolute_error": 0.546424498206999
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.12100648023034888,
+    "interaction_absolute_error": 0.12100648023034888
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.20875126450066012,
+    "interaction_absolute_error": 0.7912487354993398
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5971798060067648,
+    "interaction_absolute_error": 0.4028201939932352
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.22350342135558066,
+    "interaction_absolute_error": 0.22350342135558066
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.5520309025641235,
+    "interaction_absolute_error": 0.5520309025641235
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.09726473986483497,
+    "interaction_absolute_error": 0.09726473986483497
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.04794683512317777,
+    "interaction_absolute_error": 1.0479468351231778
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.2963214283159508,
+    "interaction_absolute_error": 0.7036785716840492
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.03668043505873081,
+    "interaction_absolute_error": 0.03668043505873081
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.04594103056900095,
+    "interaction_absolute_error": 0.9540589694309991
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.10360645529134915,
+    "interaction_absolute_error": 0.10360645529134915
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.06860171994918268,
+    "interaction_absolute_error": 1.0686017199491826
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.25726290252001305,
+    "interaction_absolute_error": 0.742737097479987
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.39829812546060717,
+    "interaction_absolute_error": 0.39829812546060717
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.43540777317552387,
+    "interaction_absolute_error": 0.43540777317552387
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0012146689526143506,
+    "interaction_absolute_error": 0.0012146689526143506
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7767620949136637,
+    "interaction_absolute_error": 0.22323790508633634
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.010815017847213282,
+    "interaction_absolute_error": 0.010815017847213282
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9876217346487945,
+    "interaction_absolute_error": 0.012378265351205453
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9565125250128765,
+    "interaction_absolute_error": 0.043487474987123464
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9877021292623411,
+    "interaction_absolute_error": 0.012297870737658867
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.3786411835169712,
+    "interaction_absolute_error": 0.6213588164830288
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.005650534578953363,
+    "interaction_absolute_error": 0.005650534578953363
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9815575968334039,
+    "interaction_absolute_error": 0.018442403166596066
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.002116317721887029,
+    "interaction_absolute_error": 0.002116317721887029
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.12771340166837925,
+    "interaction_absolute_error": 0.12771340166837925
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.005077091920722143,
+    "interaction_absolute_error": 0.005077091920722143
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.08648370322046894,
+    "interaction_absolute_error": 0.08648370322046894
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0028350913883730122,
+    "interaction_absolute_error": 0.0028350913883730122
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.07859588801516401,
+    "interaction_absolute_error": 0.07859588801516401
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.036887446523023115,
+    "interaction_absolute_error": 0.036887446523023115
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9861918691538913,
+    "interaction_absolute_error": 0.013808130846108657
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9770448523056613,
+    "interaction_absolute_error": 0.022955147694338707
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0010685662732536905,
+    "interaction_absolute_error": 0.0010685662732536905
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04070172860343944,
+    "interaction_absolute_error": 0.04070172860343944
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.000897164398339978,
+    "interaction_absolute_error": 0.000897164398339978
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8669990767632019,
+    "interaction_absolute_error": 0.13300092323679813
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.01626033042483444,
+    "interaction_absolute_error": 1.0162603304248345
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.18684745938333655,
+    "interaction_absolute_error": 0.18684745938333655
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.9264104878147618,
+    "interaction_absolute_error": 0.07358951218523824
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0022961612475980164,
+    "interaction_absolute_error": 0.0022961612475980164
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.5492017323525977,
+    "interaction_absolute_error": 1.5492017323525977
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6821051945049051,
+    "interaction_absolute_error": 0.31789480549509486
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.7201905257513008,
+    "interaction_absolute_error": 0.7201905257513008
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.46816000069805963,
+    "interaction_absolute_error": 0.46816000069805963
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.001937340340544269,
+    "interaction_absolute_error": 0.001937340340544269
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7023553514248012,
+    "interaction_absolute_error": 0.2976446485751988
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.009587845082573154,
+    "interaction_absolute_error": 0.009587845082573154
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9878807931950335,
+    "interaction_absolute_error": 0.012119206804966476
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.957921585122878,
+    "interaction_absolute_error": 0.04207841487712205
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9880088967629502,
+    "interaction_absolute_error": 0.011991103237049772
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.33238367342656405,
+    "interaction_absolute_error": 0.667616326573436
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.005674238060489894,
+    "interaction_absolute_error": 0.005674238060489894
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9863038191787997,
+    "interaction_absolute_error": 0.013696180821200277
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.002015025019866723,
+    "interaction_absolute_error": 0.002015025019866723
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.1289904307989288,
+    "interaction_absolute_error": 0.1289904307989288
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.004494846479878634,
+    "interaction_absolute_error": 0.004494846479878634
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.07075069913847398,
+    "interaction_absolute_error": 0.07075069913847398
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0028064232013711443,
+    "interaction_absolute_error": 0.0028064232013711443
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.08870055146827366,
+    "interaction_absolute_error": 0.08870055146827366
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.029278960689152367,
+    "interaction_absolute_error": 0.029278960689152367
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9860008720297521,
+    "interaction_absolute_error": 0.013999127970247938
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9752002790269404,
+    "interaction_absolute_error": 0.024799720973059602
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.002389844667600949,
+    "interaction_absolute_error": 0.002389844667600949
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04764284507501021,
+    "interaction_absolute_error": 0.04764284507501021
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.000871371543089583,
+    "interaction_absolute_error": 0.000871371543089583
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8708536779931185,
+    "interaction_absolute_error": 0.12914632200688148
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.13554327730609234,
+    "interaction_absolute_error": 1.1355432773060923
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.30484573443005897,
+    "interaction_absolute_error": 0.30484573443005897
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.9111368968427324,
+    "interaction_absolute_error": 0.08886310315726764
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0020684322410451372,
+    "interaction_absolute_error": 0.0020684322410451372
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.6304455682458157,
+    "interaction_absolute_error": 1.6304455682458157
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6641124620811031,
+    "interaction_absolute_error": 0.3358875379188969
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.759692632055839,
+    "interaction_absolute_error": 0.759692632055839
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.5325934303367453,
+    "interaction_absolute_error": 0.5325934303367453
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0016990619530267148,
+    "interaction_absolute_error": 0.0016990619530267148
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7173393904255031,
+    "interaction_absolute_error": 0.2826606095744969
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.010016833786478774,
+    "interaction_absolute_error": 0.010016833786478774
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9877940270192138,
+    "interaction_absolute_error": 0.012205972980786184
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9629836054655352,
+    "interaction_absolute_error": 0.037016394534464814
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9878851952200628,
+    "interaction_absolute_error": 0.012114804779937205
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.34753614448327996,
+    "interaction_absolute_error": 0.65246385551672
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0045942523103823345,
+    "interaction_absolute_error": 0.0045942523103823345
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.987130679035462,
+    "interaction_absolute_error": 0.012869320964537967
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0020428335763736927,
+    "interaction_absolute_error": 0.0020428335763736927
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.10704164561180889,
+    "interaction_absolute_error": 0.10704164561180889
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0049336509294568565,
+    "interaction_absolute_error": 0.0049336509294568565
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.11980186330861609,
+    "interaction_absolute_error": 0.11980186330861609
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0027104317649914167,
+    "interaction_absolute_error": 0.0027104317649914167
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.2179269566122207,
+    "interaction_absolute_error": 0.2179269566122207
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.032583185438504914,
+    "interaction_absolute_error": 0.032583185438504914
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9876413305744091,
+    "interaction_absolute_error": 0.01235866942559094
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9860495217256418,
+    "interaction_absolute_error": 0.013950478274358247
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.016919364331388853,
+    "interaction_absolute_error": 0.016919364331388853
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.1280470904084817,
+    "interaction_absolute_error": 0.1280470904084817
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0009289596253079235,
+    "interaction_absolute_error": 0.0009289596253079235
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8760532625062976,
+    "interaction_absolute_error": 0.12394673749370244
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.017774627449005657,
+    "interaction_absolute_error": 1.0177746274490056
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.286169017163293,
+    "interaction_absolute_error": 0.286169017163293
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.9001550429764237,
+    "interaction_absolute_error": 0.09984495702357632
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0037739200857573874,
+    "interaction_absolute_error": 0.0037739200857573874
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.5918893297443714,
+    "interaction_absolute_error": 1.5918893297443715
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.8272858242587089,
+    "interaction_absolute_error": 0.1727141757412911
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.754478167028539,
+    "interaction_absolute_error": 0.754478167028539
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.431755841484748,
+    "interaction_absolute_error": 0.431755841484748
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0017648840212888262,
+    "interaction_absolute_error": 0.0017648840212888262
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7237213035638458,
+    "interaction_absolute_error": 0.2762786964361542
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.006503162657880757,
+    "interaction_absolute_error": 0.006503162657880757
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9890542958336624,
+    "interaction_absolute_error": 0.010945704166337555
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9633659856480458,
+    "interaction_absolute_error": 0.036634014351954236
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9887903708639316,
+    "interaction_absolute_error": 0.011209629136068378
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.38321326473767003,
+    "interaction_absolute_error": 0.61678673526233
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.005589006728950523,
+    "interaction_absolute_error": 0.005589006728950523
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9889784550410032,
+    "interaction_absolute_error": 0.011021544958996765
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0013947148581627822,
+    "interaction_absolute_error": 0.0013947148581627822
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.08470993156631021,
+    "interaction_absolute_error": 0.08470993156631021
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.003410637875380651,
+    "interaction_absolute_error": 0.003410637875380651
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.007406970788200518,
+    "interaction_absolute_error": 0.007406970788200518
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0026264490827904163,
+    "interaction_absolute_error": 0.0026264490827904163
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04565463122244542,
+    "interaction_absolute_error": 0.04565463122244542
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.00226111894644343,
+    "interaction_absolute_error": 0.00226111894644343
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9889128193680633,
+    "interaction_absolute_error": 0.0110871806319367
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9862682233123815,
+    "interaction_absolute_error": 0.013731776687618491
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0017128525491962865,
+    "interaction_absolute_error": 0.0017128525491962865
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.02362500917038582,
+    "interaction_absolute_error": 0.02362500917038582
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0005017728364414831,
+    "interaction_absolute_error": 0.0005017728364414831
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8833309831186218,
+    "interaction_absolute_error": 0.1166690168813782
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.05850471880309899,
+    "interaction_absolute_error": 1.058504718803099
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.25113906165137445,
+    "interaction_absolute_error": 0.25113906165137445
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.908722073145579,
+    "interaction_absolute_error": 0.09127792685442104
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0018433072138418494,
+    "interaction_absolute_error": 0.0018433072138418494
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.8034986677132252,
+    "interaction_absolute_error": 1.8034986677132252
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.6984952190624928,
+    "interaction_absolute_error": 0.3015047809375072
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.7319281112149405,
+    "interaction_absolute_error": 0.7319281112149405
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.5601317425312208,
+    "interaction_absolute_error": 0.5601317425312208
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0009679670204225665,
+    "interaction_absolute_error": 0.0009679670204225665
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9403649090447054,
+    "interaction_absolute_error": 0.05963509095529462
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.03380025874756998,
+    "interaction_absolute_error": 0.03380025874756998
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9826256373220786,
+    "interaction_absolute_error": 0.017374362677921362
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.957151044617582,
+    "interaction_absolute_error": 0.04284895538241795
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9829381510397296,
+    "interaction_absolute_error": 0.01706184896027041
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.6558454832927629,
+    "interaction_absolute_error": 0.34415451670723707
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.006627009600095577,
+    "interaction_absolute_error": 0.006627009600095577
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9830671148346398,
+    "interaction_absolute_error": 0.01693288516536018
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.005046136714621063,
+    "interaction_absolute_error": 0.005046136714621063
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.22095228838031108,
+    "interaction_absolute_error": 0.22095228838031108
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.01696621275930177,
+    "interaction_absolute_error": 0.01696621275930177
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04546722061963987,
+    "interaction_absolute_error": 0.04546722061963987
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.001751547817736454,
+    "interaction_absolute_error": 0.001751547817736454
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.30662059715507317,
+    "interaction_absolute_error": 0.30662059715507317
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.011897764603393979,
+    "interaction_absolute_error": 0.011897764603393979
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9824458075361641,
+    "interaction_absolute_error": 0.017554192463835938
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9815519945936211,
+    "interaction_absolute_error": 0.01844800540637892
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0013253459369721998,
+    "interaction_absolute_error": 0.0013253459369721998
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.19648325295188698,
+    "interaction_absolute_error": 0.19648325295188698
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.002298970760965857,
+    "interaction_absolute_error": 0.002298970760965857
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.7621179096735128,
+    "interaction_absolute_error": 0.23788209032648722
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.7122206988407245,
+    "interaction_absolute_error": 0.2877793011592755
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.049853869531546136,
+    "interaction_absolute_error": 0.049853869531546136
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.7752999540127479,
+    "interaction_absolute_error": 0.22470004598725213
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.014821973965831292,
+    "interaction_absolute_error": 0.014821973965831292
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.26027153885809295,
+    "interaction_absolute_error": 1.260271538858093
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9627495475237441,
+    "interaction_absolute_error": 0.03725045247625591
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.3270207081593906,
+    "interaction_absolute_error": 0.3270207081593906
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.36566330130988667,
+    "interaction_absolute_error": 0.36566330130988667
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.004732654507427769,
+    "interaction_absolute_error": 0.004732654507427769
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.90722091421885,
+    "interaction_absolute_error": 0.09277908578115002
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.04101536841767839,
+    "interaction_absolute_error": 0.04101536841767839
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9802245806566096,
+    "interaction_absolute_error": 0.019775419343390443
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9319536184880202,
+    "interaction_absolute_error": 0.06804638151197984
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9807635545599044,
+    "interaction_absolute_error": 0.019236445440095618
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.6160461123458651,
+    "interaction_absolute_error": 0.38395388765413485
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.014723132306596633,
+    "interaction_absolute_error": 0.014723132306596633
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9808761101757832,
+    "interaction_absolute_error": 0.019123889824216755
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.006918005137268701,
+    "interaction_absolute_error": 0.006918005137268701
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.17496562309780672,
+    "interaction_absolute_error": 0.17496562309780672
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.02458236095216737,
+    "interaction_absolute_error": 0.02458236095216737
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.026341375937812245,
+    "interaction_absolute_error": 0.026341375937812245
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0006023130668862953,
+    "interaction_absolute_error": 0.0006023130668862953
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.3491903325158413,
+    "interaction_absolute_error": 0.3491903325158413
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.006315398868046884,
+    "interaction_absolute_error": 0.006315398868046884
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9798225341127847,
+    "interaction_absolute_error": 0.02017746588721525
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9786823482251752,
+    "interaction_absolute_error": 0.02131765177482481
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.004927922668100382,
+    "interaction_absolute_error": 0.004927922668100382
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.221847032756917,
+    "interaction_absolute_error": 0.221847032756917
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0031484978793898666,
+    "interaction_absolute_error": 0.0031484978793898666
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8516799764163624,
+    "interaction_absolute_error": 0.1483200235836376
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.5886378859567823,
+    "interaction_absolute_error": 0.41136211404321765
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.10366095539222195,
+    "interaction_absolute_error": 0.10366095539222195
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8244651286102506,
+    "interaction_absolute_error": 0.17553487138974944
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.003478973907443339,
+    "interaction_absolute_error": 0.003478973907443339
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.3445610923548399,
+    "interaction_absolute_error": 1.34456109235484
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9719325906082722,
+    "interaction_absolute_error": 0.028067409391727804
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.42450674914558023,
+    "interaction_absolute_error": 0.42450674914558023
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.27270704086173336,
+    "interaction_absolute_error": 0.27270704086173336
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.005509664566777928,
+    "interaction_absolute_error": 0.005509664566777928
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.8852014750410921,
+    "interaction_absolute_error": 0.11479852495890785
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.03327818907822799,
+    "interaction_absolute_error": 0.03327818907822799
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9816138730437268,
+    "interaction_absolute_error": 0.018386126956273174
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9325884512452437,
+    "interaction_absolute_error": 0.0674115487547563
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9818560324519257,
+    "interaction_absolute_error": 0.018143967548074347
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.573304488636623,
+    "interaction_absolute_error": 0.426695511363377
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.017272835407087093,
+    "interaction_absolute_error": 0.017272835407087093
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9821635479629158,
+    "interaction_absolute_error": 0.01783645203708417
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.005867561438503421,
+    "interaction_absolute_error": 0.005867561438503421
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.14927978871263625,
+    "interaction_absolute_error": 0.14927978871263625
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.020783554307577945,
+    "interaction_absolute_error": 0.020783554307577945
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.008096865073169923,
+    "interaction_absolute_error": 0.008096865073169923
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.0007577636356906892,
+    "interaction_absolute_error": 0.0007577636356906892
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.25424393198244477,
+    "interaction_absolute_error": 0.25424393198244477
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.004716538274836091,
+    "interaction_absolute_error": 0.004716538274836091
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9811207856812607,
+    "interaction_absolute_error": 0.01887921431873929
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9802659375902706,
+    "interaction_absolute_error": 0.019734062409729414
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.00547743409576984,
+    "interaction_absolute_error": 0.00547743409576984
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.16358091585042872,
+    "interaction_absolute_error": 0.16358091585042872
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0026533399925271484,
+    "interaction_absolute_error": 0.0026533399925271484
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8635433382808955,
+    "interaction_absolute_error": 0.13645666171910453
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.4487891840066694,
+    "interaction_absolute_error": 0.5512108159933307
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.13573918668556803,
+    "interaction_absolute_error": 0.13573918668556803
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.8405028962862273,
+    "interaction_absolute_error": 0.15949710371377268
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.0014963117652850855,
+    "interaction_absolute_error": 0.0014963117652850855
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.3792906733832304,
+    "interaction_absolute_error": 1.3792906733832304
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.9730217933116458,
+    "interaction_absolute_error": 0.026978206688354156
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.39224186733090977,
+    "interaction_absolute_error": 0.39224186733090977
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.2798481042997337,
+    "interaction_absolute_error": 0.2798481042997337
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.004659658592036875,
+    "interaction_absolute_error": 0.004659658592036875
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s00",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.310066175769012,
+    "interaction_absolute_error": 1.310066175769012
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s01",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.03691199370237386,
+    "interaction_absolute_error": 0.03691199370237386
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s02",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.18650619368931748,
+    "interaction_absolute_error": 1.1865061936893175
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s03",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.06493560769633899,
+    "interaction_absolute_error": 0.935064392303661
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s04",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.22846973337692783,
+    "interaction_absolute_error": 0.7715302666230721
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s05",
+    "stratum": "magnitude",
+    "y": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": false,
+    "predicted_interaction": 0.02433938575800454,
+    "interaction_absolute_error": 0.9756606142419955
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s06",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.33330142642653204,
+    "interaction_absolute_error": 0.33330142642653204
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s07",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.07020997064660295,
+    "interaction_absolute_error": 0.929790029353397
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s08",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.1023287825881023,
+    "interaction_absolute_error": 0.1023287825881023
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s09",
+    "stratum": "magnitude",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.05703654173446027,
+    "interaction_absolute_error": 0.05703654173446027
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s10",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.027164832345458856,
+    "interaction_absolute_error": 0.027164832345458856
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s11",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.10395669345693137,
+    "interaction_absolute_error": 0.10395669345693137
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s12",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.051047792785607005,
+    "interaction_absolute_error": 0.051047792785607005
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s13",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.2888861055386889,
+    "interaction_absolute_error": 0.2888861055386889
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s14",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.006317812547652957,
+    "interaction_absolute_error": 0.006317812547652957
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s15",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.11961928813205402,
+    "interaction_absolute_error": 0.880380711867946
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s16",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": 0.34270675676768303,
+    "interaction_absolute_error": 0.657293243232317
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s17",
+    "stratum": "late_stage",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.060085852801534556,
+    "interaction_absolute_error": 0.060085852801534556
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s18",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.10002769109587029,
+    "interaction_absolute_error": 0.10002769109587029
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s19",
+    "stratum": "late_stage",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.036029009877552975,
+    "interaction_absolute_error": 0.036029009877552975
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s20",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": -0.022481087735209182,
+    "interaction_absolute_error": 0.9775189122647908
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s21",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.4315480798630726,
+    "interaction_absolute_error": 1.4315480798630726
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s22",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.001796658690318531,
+    "interaction_absolute_error": 0.001796658690318531
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s23",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "interaction": -1,
+    "joint_only": false,
+    "predicted_interaction": 0.0357432767360748,
+    "interaction_absolute_error": 1.0357432767360748
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s24",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": 0.019552423695663235,
+    "interaction_absolute_error": 0.019552423695663235
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s25",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.19862376951164162,
+    "interaction_absolute_error": 1.1986237695116415
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s26",
+    "stratum": "combination",
+    "y": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "interaction": 1,
+    "joint_only": true,
+    "predicted_interaction": -0.34237769310309896,
+    "interaction_absolute_error": 1.3423776931030988
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s27",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.17674413398763333,
+    "interaction_absolute_error": 0.17674413398763333
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s28",
+    "stratum": "combination",
+    "y": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.2112315637363973,
+    "interaction_absolute_error": 0.2112315637363973
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "scene": "s29",
+    "stratum": "combination",
+    "y": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "interaction": 0,
+    "joint_only": false,
+    "predicted_interaction": -0.004693619573642671,
+    "interaction_absolute_error": 0.004693619573642671
+  }
+]

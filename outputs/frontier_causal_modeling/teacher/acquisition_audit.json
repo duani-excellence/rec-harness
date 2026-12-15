@@ -1,0 +1,50 @@
+{
+  "unit": "Unique candidate index in each acquisition prefix. Pair counts are unordered within a prefix, without matching layouts. Each row is one transfer XYZ command offset. Outcome labels are not used.",
+  "results": {
+    "12": {
+      "overlap": 0,
+      "teacher": {
+        "mean_max_xy_mm": 10.75,
+        "mean_nonzero_rows": 1.75,
+        "multirow_plans": 9,
+        "pairs_differing_in_exactly_one_row": 1
+      },
+      "uniform": {
+        "mean_max_xy_mm": 12.166666666666666,
+        "mean_nonzero_rows": 1.6666666666666667,
+        "multirow_plans": 8,
+        "pairs_differing_in_exactly_one_row": 2
+      }
+    },
+    "24": {
+      "overlap": 2,
+      "teacher": {
+        "mean_max_xy_mm": 10.375,
+        "mean_nonzero_rows": 1.7083333333333333,
+        "multirow_plans": 17,
+        "pairs_differing_in_exactly_one_row": 6
+      },
+      "uniform": {
+        "mean_max_xy_mm": 12.708333333333334,
+        "mean_nonzero_rows": 1.7083333333333333,
+        "multirow_plans": 17,
+        "pairs_differing_in_exactly_one_row": 9
+      }
+    },
+    "48": {
+      "overlap": 8,
+      "teacher": {
+        "mean_max_xy_mm": 11.479166666666666,
+        "mean_nonzero_rows": 1.7291666666666667,
+        "multirow_plans": 35,
+        "pairs_differing_in_exactly_one_row": 21
+      },
+      "uniform": {
+        "mean_max_xy_mm": 12.791666666666666,
+        "mean_nonzero_rows": 1.6875,
+        "multirow_plans": 33,
+        "pairs_differing_in_exactly_one_row": 29
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "passed": true,
+  "rollouts": 180,
+  "distinct_scenes": 30,
+  "matched_prefix_groups": 30,
+  "original_failures": 22,
+  "calls": 20924,
+  "sim_seconds": 7732.6900000000005,
+  "wall_seconds_sum": 1044.7695078691468,
+  "totals": {
+    "reference": {
+      "n": 30,
+      "success": 8,
+      "corrected": 0,
+      "changed_fail_to_success": 0,
+      "prevention_rate": 0.0,
+      "changed_success_to_fail": 0,
+      "unproductive_corrections": 0,
+      "extra_calls": 0,
+      "mean_calls": 104.4,
+      "mean_seconds": 5.1960538639687,
+      "mean_decision_seconds": 1.197777067621549e-05,
+      "mean_sim_seconds": 38.81713333333333,
+      "teacher_minus_group": {
+        "delta": 0.6,
+        "ci95": [
+          0.43333333333333335,
+          0.7666666666666667
+        ]
+      }
+    },
+    "Heuristic": {
+      "n": 30,
+      "success": 21,
+      "corrected": 30,
+      "changed_fail_to_success": 14,
+      "prevention_rate": 0.6363636363636364,
+      "changed_success_to_fail": 1,
+      "unproductive_corrections": 16,
+      "extra_calls": 379,
+      "mean_calls": 117.03333333333333,
+      "mean_seconds": 5.783419818012044,
+      "mean_decision_seconds": 0.003451831918209791,
+      "mean_sim_seconds": 43.237,
+      "teacher_minus_group": {
+        "delta": 0.16666666666666666,
+        "ci95": [
+          0.0,
+          0.3333333333333333
+        ]
+      }
+    },
+    "Human": {
+      "n": 30,
+      "success": 24,
+      "corrected": 30,
+      "changed_fail_to_success": 16,
+      "prevention_rate": 0.7272727272727273,
+      "changed_success_to_fail": 0,
+      "unproductive_corrections": 14,
+      "extra_calls": 438,
+      "mean_calls": 119,
+      "mean_seconds": 5.869122886052355,
+      "mean_decision_seconds": 0.002892970728377501,
+      "mean_sim_seconds": 43.91406666666667,
+      "teacher_minus_group": {
+        "delta": 0.06666666666666667,
+        "ci95": [
+          0.0,
+          0.16666666666666666
+        ]
+      }
+    },
+    "A": {
+      "n": 30,
+      "success": 25,
+      "corrected": 30,
+      "changed_fail_to_success": 17,
+      "prevention_rate": 0.7727272727272727,
+      "changed_success_to_fail": 0,
+      "unproductive_corrections": 13,
+      "extra_calls": 438,
+      "mean_calls": 119,
+      "mean_seconds": 5.971905256869892,
+      "mean_decision_seconds": 0.007285238957653443,
+      "mean_sim_seconds": 43.92306666666667,
+      "teacher_minus_group": {
+        "delta": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ]
+      }
+    },
+    "D": {
+      "n": 30,
+      "success": 26,
+      "corrected": 30,
+      "changed_fail_to_success": 18,
+      "prevention_rate": 0.8181818181818182,
+      "changed_success_to_fail": 0,
+      "unproductive_corrections": 12,
+      "extra_calls": 439,
+      "mean_calls": 119.03333333333333,
+      "mean_seconds": 6.129318555491045,
+      "mean_decision_seconds": 0.22634822639326255,
+      "mean_sim_seconds": 43.9376,
+      "teacher_minus_group": {
+        "delta": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "both": {
+      "n": 30,
+      "success": 30,
+      "corrected": 30,
+      "changed_fail_to_success": 22,
+      "prevention_rate": 1.0,
+      "changed_success_to_fail": 0,
+      "unproductive_corrections": 8,
+      "extra_calls": 438,
+      "mean_calls": 119,
+      "mean_seconds": 5.875829881910856,
+      "mean_decision_seconds": 1.2465286999940872e-05,
+      "mean_sim_seconds": 43.92746666666667,
+      "teacher_minus_group": {
+        "delta": -0.13333333333333333,
+        "ci95": [
+          -0.26666666666666666,
+          -0.03333333333333333
+        ]
+      }
+    }
+  }
+}

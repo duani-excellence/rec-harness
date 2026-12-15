@@ -1,0 +1,23 @@
+{
+  "model": "gpt-6.3-astra",
+  "llm_calls": 1,
+  "count_requests": 1,
+  "retries": 0,
+  "status": "generated",
+  "api_cost_usd": 1.090434,
+  "timestamp_utc": "2026-12-15T17:23:19.554048+00:00",
+  "counted_input_tokens": 29196,
+  "reservation_usd": 1.25196,
+  "served_model": "gpt-6.3-astra",
+  "input_tokens": 29196,
+  "output_tokens": 19962,
+  "cached_tokens": 0,
+  "cache_write_tokens": 29193,
+  "api_cost_is_upper_bound": false,
+  "total_tokens": 49158,
+  "reasoning_tokens": 11523,
+  "count_matches": true,
+  "within_budget": true,
+  "elapsed_seconds": 362.62377412524074,
+  "generation_seconds": 359.37407229235396
+}

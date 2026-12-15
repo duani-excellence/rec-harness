@@ -1,0 +1,1562 @@
+{
+  "s00": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 2,
+        "physical_steps": 11440,
+        "actions": 59,
+        "path": "test/s00/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 3,
+        "physical_steps": 10962,
+        "actions": 79,
+        "path": "test/s00/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 2,
+        "history_placements": 6,
+        "physical_steps": 18173,
+        "actions": 120,
+        "path": "test/s00/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17940,
+        "actions": 119,
+        "path": "test/s00/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "7c0cd0b16c76ea86d0283ff8449ada0fcb1723492caa23d7273f18d306d0f183",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s01": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 21920,
+        "actions": 119,
+        "path": "test/s01/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14274,
+        "actions": 119,
+        "path": "test/s01/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14256,
+        "actions": 119,
+        "path": "test/s01/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14250,
+        "actions": 119,
+        "path": "test/s01/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "4aadb73b1719174efc7835f4d756cda48a6a6958b20077ec8b91272cf2f6ab6c",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 0
+    },
+    "interaction": 0
+  },
+  "s02": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 2,
+        "physical_steps": 11441,
+        "actions": 59,
+        "path": "test/s02/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 3,
+        "physical_steps": 14685,
+        "actions": 99,
+        "path": "test/s02/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 5,
+        "physical_steps": 18035,
+        "actions": 119,
+        "path": "test/s02/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 18014,
+        "actions": 119,
+        "path": "test/s02/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "910a34f04b4b3a53e7f2e1a1277cd52449e3a6b879863a546daf2f9f485c9580",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s03": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 4,
+        "physical_steps": 21880,
+        "actions": 119,
+        "path": "test/s03/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 4,
+        "history_placements": 5,
+        "physical_steps": 10749,
+        "actions": 119,
+        "path": "test/s03/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 3,
+        "physical_steps": 7410,
+        "actions": 99,
+        "path": "test/s03/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10811,
+        "actions": 119,
+        "path": "test/s03/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "fca5bcaa1d8d18f2c734f9c9fb759deb6972fa8d2f8471823f35c9a9f959d750",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s04": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 4,
+        "physical_steps": 18642,
+        "actions": 99,
+        "path": "test/s04/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 4,
+        "history_placements": 5,
+        "physical_steps": 18261,
+        "actions": 120,
+        "path": "test/s04/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 5,
+        "physical_steps": 17999,
+        "actions": 119,
+        "path": "test/s04/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 18031,
+        "actions": 119,
+        "path": "test/s04/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "64598338cd1dff008f5bae6d18dafde76cc960dedd7341f6b25c02b11442491e",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s05": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 22000,
+        "actions": 119,
+        "path": "test/s05/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14332,
+        "actions": 119,
+        "path": "test/s05/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 14352,
+        "actions": 119,
+        "path": "test/s05/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14338,
+        "actions": 119,
+        "path": "test/s05/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "054bdfcefe2415d66d70086797a7a230678aba95ff6749dcbf17e7070e7e4955",
+    "effects": {
+      "fix1": 0,
+      "fix2": -1,
+      "joint": 0
+    },
+    "interaction": 1
+  },
+  "s06": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 4,
+        "history_placements": 4,
+        "physical_steps": 18663,
+        "actions": 99,
+        "path": "test/s06/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 4,
+        "history_placements": 5,
+        "physical_steps": 10766,
+        "actions": 119,
+        "path": "test/s06/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10845,
+        "actions": 119,
+        "path": "test/s06/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10819,
+        "actions": 119,
+        "path": "test/s06/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "e4e4f4575b9f00a6d316a9cd81ceefe233787909f108a526f8994d4c5a405c0f",
+    "effects": {
+      "fix1": 0,
+      "fix2": 1,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s07": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 4,
+        "physical_steps": 18638,
+        "actions": 99,
+        "path": "test/s07/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 4,
+        "history_placements": 4,
+        "physical_steps": 14720,
+        "actions": 99,
+        "path": "test/s07/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 5,
+        "physical_steps": 17954,
+        "actions": 119,
+        "path": "test/s07/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17983,
+        "actions": 119,
+        "path": "test/s07/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "0f8a56fbd622f8b1c726a8ef518f20f5bb6e98b1ee34e79850573d69f5dba7e9",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s08": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 2,
+        "physical_steps": 11390,
+        "actions": 59,
+        "path": "test/s08/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17979,
+        "actions": 119,
+        "path": "test/s08/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 4,
+        "physical_steps": 14622,
+        "actions": 99,
+        "path": "test/s08/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17996,
+        "actions": 119,
+        "path": "test/s08/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "5f7bde6b324438f45bd95bc697a19eb44317dd37b99ddf0e66c8013c90375e18",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s09": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 4,
+        "history_placements": 5,
+        "physical_steps": 22104,
+        "actions": 120,
+        "path": "test/s09/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 4,
+        "history_placements": 5,
+        "physical_steps": 18215,
+        "actions": 120,
+        "path": "test/s09/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17914,
+        "actions": 119,
+        "path": "test/s09/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17976,
+        "actions": 119,
+        "path": "test/s09/joint"
+      }
+    },
+    "stratum": "magnitude",
+    "matched_snapshot": "fac9af568514f00becb2ec1b8e352c13f1ff9ef64d04c00fd4bcd3e78a22c630",
+    "effects": {
+      "fix1": 0,
+      "fix2": 1,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s10": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 21876,
+        "actions": 119,
+        "path": "test/s10/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14290,
+        "actions": 119,
+        "path": "test/s10/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14275,
+        "actions": 119,
+        "path": "test/s10/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14301,
+        "actions": 119,
+        "path": "test/s10/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "296f19cdea6c0f682c8ad30a3ee8fd68e3ab57ca9d75ad9988cec9d5cc91a2a0",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 0
+    },
+    "interaction": 0
+  },
+  "s11": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 4,
+        "history_placements": 6,
+        "physical_steps": 21844,
+        "actions": 119,
+        "path": "test/s11/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 10736,
+        "actions": 119,
+        "path": "test/s11/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10743,
+        "actions": 119,
+        "path": "test/s11/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10788,
+        "actions": 119,
+        "path": "test/s11/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "fb7542ce01007b45a859a9b667df48f2762b2f4453cc1c9723d8566a4449c543",
+    "effects": {
+      "fix1": 0,
+      "fix2": 1,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s12": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 2,
+        "physical_steps": 11388,
+        "actions": 59,
+        "path": "test/s12/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17902,
+        "actions": 119,
+        "path": "test/s12/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 2,
+        "physical_steps": 7440,
+        "actions": 59,
+        "path": "test/s12/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17953,
+        "actions": 119,
+        "path": "test/s12/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "e319d6efb27bda4d89f5cc264af9054ce394c895bbfc0281afde16a5fb9efca1",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s13": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 1,
+        "history_placements": 5,
+        "physical_steps": 22135,
+        "actions": 120,
+        "path": "test/s13/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 18038,
+        "actions": 119,
+        "path": "test/s13/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 5,
+        "physical_steps": 18037,
+        "actions": 119,
+        "path": "test/s13/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 18112,
+        "actions": 119,
+        "path": "test/s13/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "17a8550aed2b7935d886cc6201d3cf6665ff377aa3ec057e7cf649cb8a5ae03a",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s14": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 21964,
+        "actions": 119,
+        "path": "test/s14/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14317,
+        "actions": 119,
+        "path": "test/s14/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14308,
+        "actions": 119,
+        "path": "test/s14/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14317,
+        "actions": 119,
+        "path": "test/s14/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "d276a25658bfc4af8f6d26928d93439aacc668af1f19cc466553867a7bdda3ea",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 0
+    },
+    "interaction": 0
+  },
+  "s15": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 2,
+        "history_placements": 5,
+        "physical_steps": 22036,
+        "actions": 120,
+        "path": "test/s15/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 5,
+        "history_placements": 5,
+        "physical_steps": 18153,
+        "actions": 120,
+        "path": "test/s15/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 5,
+        "physical_steps": 17939,
+        "actions": 119,
+        "path": "test/s15/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17990,
+        "actions": 119,
+        "path": "test/s15/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "68a28e42d834f7c027a5d4aa126367da83eb31444ca176b52f38c4cde264436c",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s16": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 1,
+        "physical_steps": 7928,
+        "actions": 39,
+        "path": "test/s16/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 5,
+        "history_placements": 5,
+        "physical_steps": 18150,
+        "actions": 119,
+        "path": "test/s16/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 1,
+        "physical_steps": 3975,
+        "actions": 39,
+        "path": "test/s16/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 18124,
+        "actions": 119,
+        "path": "test/s16/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "e8d7c2ad1e01b9c8959347eab739f0f19dd217edaba71162bc822380cd95471e",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s17": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 21820,
+        "actions": 119,
+        "path": "test/s17/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17927,
+        "actions": 119,
+        "path": "test/s17/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17899,
+        "actions": 119,
+        "path": "test/s17/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17938,
+        "actions": 119,
+        "path": "test/s17/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "7892305f1e428e3df5b09cb68d37a209745df09a308ee9318c4fbccf1b209192",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 0
+    },
+    "interaction": 0
+  },
+  "s18": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 5,
+        "physical_steps": 21816,
+        "actions": 119,
+        "path": "test/s18/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17949,
+        "actions": 119,
+        "path": "test/s18/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 5,
+        "physical_steps": 17923,
+        "actions": 119,
+        "path": "test/s18/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17987,
+        "actions": 119,
+        "path": "test/s18/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "9827c41386a8000755f42d315bd8764d5d0acb5734cb546c7147c0fb88cb4c79",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s19": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 2,
+        "physical_steps": 11369,
+        "actions": 59,
+        "path": "test/s19/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14330,
+        "actions": 119,
+        "path": "test/s19/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 2,
+        "history_placements": 2,
+        "physical_steps": 3760,
+        "actions": 59,
+        "path": "test/s19/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14344,
+        "actions": 119,
+        "path": "test/s19/joint"
+      }
+    },
+    "stratum": "late_stage",
+    "matched_snapshot": "83283519a4998f3103b42547143f67e54dca8a8217517f6486c7ed48e99c55ff",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s20": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 21907,
+        "actions": 119,
+        "path": "test/s20/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17978,
+        "actions": 119,
+        "path": "test/s20/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17990,
+        "actions": 119,
+        "path": "test/s20/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 18016,
+        "actions": 119,
+        "path": "test/s20/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "32291a1537446bb91a71ebc240e26a856280eda0e8c58f97361fe2ba33253b6a",
+    "effects": {
+      "fix1": 1,
+      "fix2": 1,
+      "joint": 1
+    },
+    "interaction": -1
+  },
+  "s21": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 3,
+        "physical_steps": 14893,
+        "actions": 79,
+        "path": "test/s21/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 14299,
+        "actions": 119,
+        "path": "test/s21/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 6,
+        "physical_steps": 14341,
+        "actions": 119,
+        "path": "test/s21/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14336,
+        "actions": 119,
+        "path": "test/s21/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "dd6aacf5abbb054ab34aadde5ed261501db466ad3fd77a89e36f6a317392abd9",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s22": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 1,
+        "history_placements": 5,
+        "physical_steps": 21974,
+        "actions": 119,
+        "path": "test/s22/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14328,
+        "actions": 119,
+        "path": "test/s22/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "object_not_uniquely_visible",
+        "endpoint_layers": 1,
+        "history_placements": 5,
+        "physical_steps": 14535,
+        "actions": 120,
+        "path": "test/s22/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14320,
+        "actions": 119,
+        "path": "test/s22/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "9afda9afb7a3fe84b083f3d69885a8c7e0970574de5c8822103da72834bb4a0c",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s23": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 5,
+        "physical_steps": 21993,
+        "actions": 119,
+        "path": "test/s23/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10817,
+        "actions": 119,
+        "path": "test/s23/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10819,
+        "actions": 119,
+        "path": "test/s23/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10793,
+        "actions": 119,
+        "path": "test/s23/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "0e5198b7f8db6a37e6216dc4d35c1cddca479b64b43b61c8068dc9d59f819119",
+    "effects": {
+      "fix1": 1,
+      "fix2": 1,
+      "joint": 1
+    },
+    "interaction": -1
+  },
+  "s24": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 21974,
+        "actions": 119,
+        "path": "test/s24/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10836,
+        "actions": 119,
+        "path": "test/s24/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10784,
+        "actions": 119,
+        "path": "test/s24/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10818,
+        "actions": 119,
+        "path": "test/s24/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "2e1efdb10eff21ceb1dd19d0f0f617621e31dec30ed80ce441523095fe1f72e4",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 0
+    },
+    "interaction": 0
+  },
+  "s25": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 4,
+        "history_placements": 4,
+        "physical_steps": 18725,
+        "actions": 99,
+        "path": "test/s25/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 10834,
+        "actions": 119,
+        "path": "test/s25/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 10782,
+        "actions": 119,
+        "path": "test/s25/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 10812,
+        "actions": 119,
+        "path": "test/s25/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "53e2095c25b8d33e9e17d00d847777bab3c2678635e806f11d91feb138af93b4",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s26": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 3,
+        "physical_steps": 14871,
+        "actions": 79,
+        "path": "test/s26/ref"
+      },
+      "fix1": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 5,
+        "physical_steps": 14187,
+        "actions": 119,
+        "path": "test/s26/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 6,
+        "physical_steps": 14247,
+        "actions": 119,
+        "path": "test/s26/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14224,
+        "actions": 119,
+        "path": "test/s26/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "dde0a17e67a55335a84e7fb8dbe52221a8d2ed3e8904362e84bf0c7e5386c71a",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 1
+  },
+  "s27": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 2,
+        "history_placements": 5,
+        "physical_steps": 21867,
+        "actions": 119,
+        "path": "test/s27/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17932,
+        "actions": 119,
+        "path": "test/s27/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 17923,
+        "actions": 119,
+        "path": "test/s27/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 17950,
+        "actions": 119,
+        "path": "test/s27/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "4909cc99e9c7a4fcd8fd6dfacbfbd17fdf0f645dc82a11d61fac1a1e1fda2506",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s28": {
+    "scores": {
+      "ref": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": "placement_not_confirmed",
+        "endpoint_layers": 3,
+        "history_placements": 3,
+        "physical_steps": 14874,
+        "actions": 79,
+        "path": "test/s28/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14213,
+        "actions": 119,
+        "path": "test/s28/fix1"
+      },
+      "fix2": {
+        "y": 0,
+        "reason": "tower_order_or_support_incorrect",
+        "policy_stop": null,
+        "endpoint_layers": 5,
+        "history_placements": 6,
+        "physical_steps": 14164,
+        "actions": 119,
+        "path": "test/s28/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14179,
+        "actions": 119,
+        "path": "test/s28/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "1fa3de46298b35a52299bf978d130368b4d34758fc90c55595dceddb337c7cae",
+    "effects": {
+      "fix1": 1,
+      "fix2": 0,
+      "joint": 1
+    },
+    "interaction": 0
+  },
+  "s29": {
+    "scores": {
+      "ref": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 21887,
+        "actions": 119,
+        "path": "test/s29/ref"
+      },
+      "fix1": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14290,
+        "actions": 119,
+        "path": "test/s29/fix1"
+      },
+      "fix2": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14251,
+        "actions": 119,
+        "path": "test/s29/fix2"
+      },
+      "joint": {
+        "y": 1,
+        "reason": null,
+        "policy_stop": null,
+        "endpoint_layers": 6,
+        "history_placements": 6,
+        "physical_steps": 14275,
+        "actions": 119,
+        "path": "test/s29/joint"
+      }
+    },
+    "stratum": "combination",
+    "matched_snapshot": "146282ce5ef5413f7d143a881f5020a0977ac94549ed1fc6c0cbcb84758415a1",
+    "effects": {
+      "fix1": 0,
+      "fix2": 0,
+      "joint": 0
+    },
+    "interaction": 0
+  }
+}

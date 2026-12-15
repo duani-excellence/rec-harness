@@ -1,0 +1,142 @@
+{
+  "approved": true,
+  "timestamp_utc": "2026-12-15T17:29:47.833711+00:00",
+  "reviewer": "Codex implementation agent, not the teacher",
+  "source_sha256": "ef5703917aedf456bd411d88a1ba4c40abcc2a2d9dd37c345bad5de2b797a818",
+  "worker_sha256": "30fe6c3ef685c01f38b88a1823f1ad58335003b66bd5d25573d972ba95696a18",
+  "modules": [
+    "import math",
+    "import numpy as np"
+  ],
+  "methods": [
+    {
+      "name": "_xy",
+      "line": 5
+    },
+    {
+      "name": "_tilt",
+      "line": 9
+    },
+    {
+      "name": "_arm",
+      "line": 14
+    },
+    {
+      "name": "_intact",
+      "line": 18
+    },
+    {
+      "name": "_ridge",
+      "line": 28
+    },
+    {
+      "name": "_sig",
+      "line": 46
+    },
+    {
+      "name": "_geom",
+      "line": 50
+    },
+    {
+      "name": "_action_features",
+      "line": 320
+    },
+    {
+      "name": "_dist",
+      "line": 331
+    },
+    {
+      "name": "select_experiments",
+      "line": 336
+    },
+    {
+      "name": "__init__",
+      "line": 63
+    },
+    {
+      "name": "_field",
+      "line": 83
+    },
+    {
+      "name": "_fit_mechanics",
+      "line": 94
+    },
+    {
+      "name": "_free",
+      "line": 125
+    },
+    {
+      "name": "_landmat",
+      "line": 138
+    },
+    {
+      "name": "_fit_steps",
+      "line": 151
+    },
+    {
+      "name": "_terminal",
+      "line": 191
+    },
+    {
+      "name": "_roll",
+      "line": 202
+    },
+    {
+      "name": "_gates",
+      "line": 246
+    },
+    {
+      "name": "fit",
+      "line": 258
+    },
+    {
+      "name": "predict",
+      "line": 307
+    },
+    {
+      "name": "predict_effect",
+      "line": 316
+    }
+  ],
+  "numpy_members": [
+    "abs",
+    "any",
+    "arange",
+    "argmax",
+    "array",
+    "asarray",
+    "broadcast_to",
+    "clip",
+    "column_stack",
+    "concatenate",
+    "cumsum",
+    "diag",
+    "empty",
+    "exp",
+    "eye",
+    "full",
+    "linalg",
+    "log",
+    "log1p",
+    "max",
+    "maximum",
+    "mean",
+    "median",
+    "minimum",
+    "ones",
+    "outer",
+    "random",
+    "repeat",
+    "sqrt",
+    "stack",
+    "std",
+    "sum",
+    "zeros",
+    "zeros_like"
+  ],
+  "model_policy": "Only local numerical functions, math and bounded numerical NumPy access. Imports, top-level statements, dataflow, all function definitions, and RNG reviewed before execution.",
+  "random_seed": 17419,
+  "training_only": "fit uses the initial frame, plan, y and post-attempt trajectory. The experiment selector fits this same model, then scores the candidate plans on a synthetic representative source layout. It receives no additional labels.",
+  "prediction_scope": "predict reads the current state (k,p,table,supports), its proposed plan and fitted model fields only. predict_effect subtracts predictions from the same state. _roll is a NumPy reduced-order predictor with antithetic perturbations and fixed noise, without simulator calls.",
+  "review_limits": "This is a source and permission check. Numerical suitability, generalization, and retrospective physical credit remain separate empirical questions."
+}

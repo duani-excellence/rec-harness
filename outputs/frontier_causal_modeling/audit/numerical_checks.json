@@ -1,0 +1,22 @@
+{
+  "exact": true,
+  "outputs": [
+    "A_00.json",
+    "A_12.json",
+    "A_24.json",
+    "A_48.json",
+    "B_12.json",
+    "B_24.json",
+    "B_48.json",
+    "C_00.json",
+    "C_12.json",
+    "C_24.json",
+    "C_48.json",
+    "D_12.json",
+    "D_24.json",
+    "D_48.json",
+    "Heuristic_00.json",
+    "Human_00.json"
+  ],
+  "online_model_calls": 0
+}

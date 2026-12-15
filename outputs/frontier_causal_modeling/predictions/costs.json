@@ -1,0 +1,121 @@
+[
+  {
+    "group": "A",
+    "budget": 0,
+    "n_training": 12,
+    "fit_seconds": 0.0009182500652968884,
+    "infer_seconds": 0.01999616716057062
+  },
+  {
+    "group": "C",
+    "budget": 0,
+    "n_training": 12,
+    "fit_seconds": 0.019592707976698875,
+    "infer_seconds": 0.3981539588421583,
+    "process_seconds": 0.4876669580116868
+  },
+  {
+    "group": "Human",
+    "budget": 0,
+    "n_training": 12,
+    "fit_seconds": 2.9997900128364563e-06,
+    "infer_seconds": 0.013965415768325329
+  },
+  {
+    "group": "Heuristic",
+    "budget": 0,
+    "n_training": 12,
+    "fit_seconds": 1.3746321201324463e-06,
+    "infer_seconds": 0.0014102919958531857
+  },
+  {
+    "group": "A",
+    "budget": 12,
+    "n_training": 24,
+    "fit_seconds": 0.0016093752346932888,
+    "infer_seconds": 0.02031508320942521
+  },
+  {
+    "group": "B",
+    "budget": 12,
+    "n_training": 24,
+    "fit_seconds": 0.0013048341497778893,
+    "infer_seconds": 0.020333499647676945
+  },
+  {
+    "group": "C",
+    "budget": 12,
+    "n_training": 24,
+    "fit_seconds": 0.03724354086443782,
+    "infer_seconds": 0.3972433339804411,
+    "process_seconds": 0.5065151252783835
+  },
+  {
+    "group": "D",
+    "budget": 12,
+    "n_training": 24,
+    "fit_seconds": 0.03786137467250228,
+    "infer_seconds": 0.40586062520742416,
+    "process_seconds": 0.5149017502553761
+  },
+  {
+    "group": "A",
+    "budget": 24,
+    "n_training": 36,
+    "fit_seconds": 0.002220666967332363,
+    "infer_seconds": 0.02058866573497653
+  },
+  {
+    "group": "B",
+    "budget": 24,
+    "n_training": 36,
+    "fit_seconds": 0.001935834065079689,
+    "infer_seconds": 0.02020033309236169
+  },
+  {
+    "group": "C",
+    "budget": 24,
+    "n_training": 36,
+    "fit_seconds": 0.05527954129502177,
+    "infer_seconds": 0.4041103748604655,
+    "process_seconds": 0.5320224999450147
+  },
+  {
+    "group": "D",
+    "budget": 24,
+    "n_training": 36,
+    "fit_seconds": 0.05579120898619294,
+    "infer_seconds": 0.40432799980044365,
+    "process_seconds": 0.5340028749778867
+  },
+  {
+    "group": "A",
+    "budget": 48,
+    "n_training": 60,
+    "fit_seconds": 0.004560333210974932,
+    "infer_seconds": 0.02083675004541874
+  },
+  {
+    "group": "B",
+    "budget": 48,
+    "n_training": 60,
+    "fit_seconds": 0.003422082867473364,
+    "infer_seconds": 0.020349417347460985
+  },
+  {
+    "group": "C",
+    "budget": 48,
+    "n_training": 60,
+    "fit_seconds": 0.0892702923156321,
+    "infer_seconds": 0.40287125017493963,
+    "process_seconds": 0.5674298331141472
+  },
+  {
+    "group": "D",
+    "budget": 48,
+    "n_training": 60,
+    "fit_seconds": 0.08930258266627789,
+    "infer_seconds": 0.3950381251052022,
+    "process_seconds": 0.5590974581427872
+  }
+]

@@ -1,0 +1,54 @@
+task: ordered_tower
+instruction: Build the six-layer tower on the marked base in the specified bottom-to-top color order. Release all cubes and leave the tower stable.
+table_height: 0.18
+cube_size: 0.04
+spawn_jitter: 0.008
+safe_transfer_height: 0.50
+sample_period_s: 0.05
+wall_seconds: 180
+sim_seconds: 300
+max_actions: 500
+final_dwell_s: 0.55
+
+palette:
+  red: [0.93, 0.055, 0.04, 1.0]
+  green: [0.035, 0.86, 0.10, 1.0]
+  blue: [0.045, 0.28, 0.94, 1.0]
+  yellow: [0.95, 0.86, 0.055, 1.0]
+  purple: [0.70, 0.12, 0.80, 1.0]
+  orange: [1.00, 0.40, 0.045, 1.0]
+
+objects:
+  tower_r: {color: red, xy: [0.36, -0.18]}
+  tower_g: {color: green, xy: [0.36, 0.00]}
+  tower_b: {color: blue, xy: [0.36, 0.18]}
+  tower_y: {color: yellow, xy: [0.56, -0.18]}
+  tower_p: {color: purple, xy: [0.64, 0.04]}
+  tower_o: {color: orange, xy: [0.56, 0.18]}
+
+zones:
+  tower_base:
+    center: [0.48, 0.00]
+    half_extents: [0.037, 0.037]
+    slots: [[0.48, 0.00]]
+
+goal:
+  stacks:
+    tower:
+      xy: [0.48, 0.00]
+      bottom_to_top: [tower_r, tower_g, tower_b, tower_y, tower_p, tower_o]
+
+scoring:
+  stable_duration_s: 0.35
+  min_stable_samples: 6
+  max_sample_gap_s: 0.075
+  placement_duration_s: 0.12
+  min_placement_samples: 3
+  min_lift_m: 0.022
+  table_bottom_tolerance_m: 0.010
+  stack_axis_tolerance_m: 0.025
+  stack_xy_tolerance_m: 0.018
+  stack_height_tolerance_m: 0.012
+  released_width_m: 0.055
+  max_linear_speed_m_s: 0.030
+  max_angular_speed_rad_s: 0.45

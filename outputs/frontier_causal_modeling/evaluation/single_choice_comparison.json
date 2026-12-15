@@ -1,0 +1,133 @@
+{
+  "A vs B": {
+    "wins": [
+      "s11"
+    ],
+    "losses": [
+      "s18"
+    ],
+    "ties": 28
+  },
+  "A vs C": {
+    "wins": [],
+    "losses": [
+      "s05",
+      "s18"
+    ],
+    "ties": 28
+  },
+  "A vs D": {
+    "wins": [],
+    "losses": [
+      "s05",
+      "s18"
+    ],
+    "ties": 28
+  },
+  "A vs Human": {
+    "wins": [],
+    "losses": [
+      "s05"
+    ],
+    "ties": 29
+  },
+  "A vs Heuristic": {
+    "wins": [
+      "s13",
+      "s27",
+      "s28"
+    ],
+    "losses": [
+      "s18"
+    ],
+    "ties": 26
+  },
+  "B vs C": {
+    "wins": [],
+    "losses": [
+      "s05",
+      "s11"
+    ],
+    "ties": 28
+  },
+  "B vs D": {
+    "wins": [],
+    "losses": [
+      "s05",
+      "s11"
+    ],
+    "ties": 28
+  },
+  "B vs Human": {
+    "wins": [
+      "s18"
+    ],
+    "losses": [
+      "s05",
+      "s11"
+    ],
+    "ties": 27
+  },
+  "B vs Heuristic": {
+    "wins": [
+      "s13",
+      "s27",
+      "s28"
+    ],
+    "losses": [
+      "s11"
+    ],
+    "ties": 26
+  },
+  "C vs D": {
+    "wins": [],
+    "losses": [],
+    "ties": 30
+  },
+  "C vs Human": {
+    "wins": [
+      "s18"
+    ],
+    "losses": [],
+    "ties": 29
+  },
+  "C vs Heuristic": {
+    "wins": [
+      "s05",
+      "s13",
+      "s27",
+      "s28"
+    ],
+    "losses": [],
+    "ties": 26
+  },
+  "D vs Human": {
+    "wins": [
+      "s18"
+    ],
+    "losses": [],
+    "ties": 29
+  },
+  "D vs Heuristic": {
+    "wins": [
+      "s05",
+      "s13",
+      "s27",
+      "s28"
+    ],
+    "losses": [],
+    "ties": 26
+  },
+  "Human vs Heuristic": {
+    "wins": [
+      "s05",
+      "s13",
+      "s27",
+      "s28"
+    ],
+    "losses": [
+      "s18"
+    ],
+    "ties": 25
+  }
+}

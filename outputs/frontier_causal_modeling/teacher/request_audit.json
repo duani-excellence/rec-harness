@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "initial_records": 12,
+  "observed_frame_fields": [
+    "fingers",
+    "k",
+    "p",
+    "q",
+    "supports",
+    "t",
+    "table",
+    "tcp",
+    "v",
+    "w",
+    "width"
+  ],
+  "model": "gpt-6.3-astra",
+  "input_token_preflight": 29196,
+  "actual_usage": {
+    "input_tokens": 29196,
+    "input_tokens_details": {
+      "cache_write_tokens": 29193,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 29193
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 19962,
+    "output_tokens_details": {
+      "reasoning_tokens": 11523
+    },
+    "total_tokens": 49158
+  },
+  "generated_sources_preserved": true,
+  "api_cost_usd": 1.090434,
+  "request_sha256": "79c68241d322b2af3d5758d92827999998e3dd2b4c67fc1c30acda83f328b0dd",
+  "response_sha256": "ca887a45e26b69799478a246c99d4f8853549bc85946f67f9267f9174cfbecc5",
+  "model_sha256": "ef5703917aedf456bd411d88a1ba4c40abcc2a2d9dd37c345bad5de2b797a818",
+  "public_functions": [
+    "TaskModel",
+    "select_experiments"
+  ],
+  "imports": [
+    "import math",
+    "import numpy as np"
+  ]
+}

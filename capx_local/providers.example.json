@@ -1,0 +1,42 @@
+{
+  "openai": {
+    "model": "gpt-6.3-astra",
+    "base_url": "https://api.openai.com/v1",
+    "supports_images": true,
+    "discover_model": true,
+    "reasoning_effort": "low",
+    "image_detail": "low",
+    "timeout_seconds": 45.0,
+    "max_retries": 0,
+    "context_window_tokens": 1050000,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 1200,
+    "max_cost_usd_per_call": "0.20",
+    "input_usd_per_million": "8.00",
+    "cached_input_usd_per_million": "0.40",
+    "cache_write_usd_per_million": "10.00",
+    "output_usd_per_million": "40.00",
+    "price_source": "https://developers.openai.com/api/docs/pricing",
+    "price_verified_at": "2026-12-12"
+  },
+  "deepseek": {
+    "model": "deepseek-v4-pro",
+    "base_url": "https://api.deepseek.com",
+    "supports_images": false,
+    "discover_model": true,
+    "reasoning_effort": "none",
+    "image_detail": "low",
+    "timeout_seconds": 45.0,
+    "max_retries": 0,
+    "context_window_tokens": 1048576,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1200,
+    "max_cost_usd_per_call": "1.50",
+    "input_usd_per_million": "1.32",
+    "cached_input_usd_per_million": "0.044",
+    "cache_write_usd_per_million": null,
+    "output_usd_per_million": "3.96",
+    "price_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "price_verified_at": "2026-12-12"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "independent_scenes": 30,
+  "strict_reference_successes": 7,
+  "oracle_best_single_successes_including_reference": 20,
+  "oracle_best_all_successes_including_reference": 30,
+  "joint_only_rescues": 10,
+  "strict_successes_by_arm": {
+    "ref": 7,
+    "fix1": 17,
+    "fix2": 11,
+    "joint": 30
+  },
+  "signed_interaction_frequency": {
+    "-2": 0,
+    "-1": 2,
+    "0": 17,
+    "1": 11,
+    "2": 0
+  },
+  "prediction_rows": 1920,
+  "distinct_physical_endpoints": 120
+}
